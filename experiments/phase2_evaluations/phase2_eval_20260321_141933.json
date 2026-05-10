@@ -1,0 +1,456 @@
+[
+  {
+    "game": "doorkey",
+    "model": "dorl",
+    "train_env": "MiniGrid-DoorKey-16x16-v0",
+    "test_env_description": "32\u00d732 grid (4\u00d7 search space)",
+    "n_seeds": 10,
+    "seed_results": {
+      "42": {
+        "seed": 42,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_dorl_rewdoor_deep_s42/final_model.zip",
+        "train": {
+          "mean_reward": 1.9875898437500001,
+          "std_reward": 0.0028105217652196653,
+          "min_reward": 1.98171875,
+          "max_reward": 1.9919140625,
+          "mean_length": 35.3,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.1,
+          "std_reward": 0.2,
+          "min_reward": 0.0,
+          "max_reward": 0.5,
+          "mean_length": 10240.0,
+          "episodes": 20
+        },
+        "generalization_gap": 0.9496878089237318
+      },
+      "123": {
+        "seed": 123,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_dorl_rewdoor_deep_s123/final_model.zip",
+        "train": {
+          "mean_reward": 1.8885917968750001,
+          "std_reward": 0.43327973699020084,
+          "min_reward": 0.0,
+          "max_reward": 1.9933203124999999,
+          "mean_length": 160.45,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.5484970703125,
+          "std_reward": 0.7022497023292906,
+          "min_reward": 0.0,
+          "max_reward": 1.99208984375,
+          "mean_length": 8721.1,
+          "episodes": 20
+        },
+        "generalization_gap": 0.7095735186290215
+      },
+      "456": {
+        "seed": 456,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_dorl_rewdoor_deep_s456/final_model.zip",
+        "train": {
+          "mean_reward": 1.7890839843750002,
+          "std_reward": 0.5056289084190324,
+          "min_reward": 0.0,
+          "max_reward": 1.992265625,
+          "mean_length": 415.05,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 10240.0,
+          "episodes": 20
+        },
+        "generalization_gap": 1.0
+      },
+      "789": {
+        "seed": 789,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_dorl_rewdoor_deep_s789/final_model.zip",
+        "train": {
+          "mean_reward": 1.91329296875,
+          "std_reward": 0.32423849504540875,
+          "min_reward": 0.5,
+          "max_reward": 1.9919140625,
+          "mean_length": 161.3,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.2,
+          "std_reward": 0.3674234614174767,
+          "min_reward": 0.0,
+          "max_reward": 1.0,
+          "mean_length": 10240.0,
+          "episodes": 20
+        },
+        "generalization_gap": 0.8954681780225928
+      },
+      "1000": {
+        "seed": 1000,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_dorl_rewdoor_deep_s1000/final_model.zip",
+        "train": {
+          "mean_reward": 1.7388906250000002,
+          "std_reward": 0.5974705330066742,
+          "min_reward": 0.0,
+          "max_reward": 1.9905078125,
+          "mean_length": 415.6,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.274701171875,
+          "std_reward": 0.5107305939881295,
+          "min_reward": 0.0,
+          "max_reward": 1.9940234375,
+          "mean_length": 9731.4,
+          "episodes": 20
+        },
+        "generalization_gap": 0.8420250429063071
+      },
+      "2024": {
+        "seed": 2024,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_dorl_rewdoor_deep_s2024/final_model.zip",
+        "train": {
+          "mean_reward": 1.788591796875,
+          "std_reward": 0.5962023288023574,
+          "min_reward": 0.0,
+          "max_reward": 1.99015625,
+          "mean_length": 288.45,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.17473193359375,
+          "std_reward": 0.4537597634757324,
+          "min_reward": 0.0,
+          "max_reward": 1.994638671875,
+          "mean_length": 9731.05,
+          "episodes": 20
+        },
+        "generalization_gap": 0.9023075394290418
+      },
+      "2025": {
+        "seed": 2025,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_dorl_rewdoor_deep_s2025/final_model.zip",
+        "train": {
+          "mean_reward": 1.3680390625,
+          "std_reward": 0.7504776635045106,
+          "min_reward": 0.0,
+          "max_reward": 1.9912109375,
+          "mean_length": 1171.8,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.1,
+          "std_reward": 0.2,
+          "min_reward": 0.0,
+          "max_reward": 0.5,
+          "mean_length": 10240.0,
+          "episodes": 20
+        },
+        "generalization_gap": 0.9269026720499802
+      },
+      "2026": {
+        "seed": 2026,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_dorl_rewdoor_deep_s2026/final_model.zip",
+        "train": {
+          "mean_reward": 1.291791015625,
+          "std_reward": 0.7896637278883636,
+          "min_reward": 0.0,
+          "max_reward": 1.989453125,
+          "mean_length": 1175.35,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.59780712890625,
+          "std_reward": 0.7641213106794574,
+          "min_reward": 0.0,
+          "max_reward": 1.992265625,
+          "mean_length": 8216.95,
+          "episodes": 20
+        },
+        "generalization_gap": 0.537226128936176
+      },
+      "3141": {
+        "seed": 3141,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_dorl_rewdoor_deep_s3141/final_model.zip",
+        "train": {
+          "mean_reward": 1.61575390625,
+          "std_reward": 0.6633043344430536,
+          "min_reward": 0.0,
+          "max_reward": 1.9926171875,
+          "mean_length": 666.3,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.17453857421875002,
+          "std_reward": 0.4529843719817693,
+          "min_reward": 0.0,
+          "max_reward": 1.990771484375,
+          "mean_length": 9733.25,
+          "episodes": 20
+        },
+        "generalization_gap": 0.8919770061866438
+      },
+      "9999": {
+        "seed": 9999,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_dorl_rewdoor_deep_s9999/final_model.zip",
+        "train": {
+          "mean_reward": 1.4411933593749997,
+          "std_reward": 0.7667188461711009,
+          "min_reward": 0.0,
+          "max_reward": 1.99015625,
+          "mean_length": 921.05,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.075,
+          "std_reward": 0.17853571071357124,
+          "min_reward": 0.0,
+          "max_reward": 0.5,
+          "mean_length": 10240.0,
+          "episodes": 20
+        },
+        "generalization_gap": 0.9479597935196391
+      }
+    },
+    "aggregate": {
+      "mean_train_reward": 1.6822818359374998,
+      "std_train_reward": 0.24240397988345805,
+      "mean_test_reward": 0.224527587890625,
+      "std_test_reward": 0.19893514258837924,
+      "mean_gen_gap": 0.8603127688603134,
+      "std_gen_gap": 0.13786485464658946
+    }
+  },
+  {
+    "game": "doorkey",
+    "model": "hdorl",
+    "train_env": "MiniGrid-DoorKey-16x16-v0",
+    "test_env_description": "32\u00d732 grid (4\u00d7 search space)",
+    "n_seeds": 10,
+    "seed_results": {
+      "42": {
+        "seed": 42,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_hdorl_rewdoor_deep_s42/final_model.zip",
+        "train": {
+          "mean_reward": 1.7880644531250003,
+          "std_reward": 0.5960273819688237,
+          "min_reward": 0.0,
+          "max_reward": 1.989453125,
+          "mean_length": 289.95,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.62345751953125,
+          "std_reward": 0.7534207607672352,
+          "min_reward": 0.0,
+          "max_reward": 1.9934960937500001,
+          "mean_length": 8209.55,
+          "episodes": 20
+        },
+        "generalization_gap": 0.6513226811026677
+      },
+      "123": {
+        "seed": 123,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_hdorl_rewdoor_deep_s123/final_model.zip",
+        "train": {
+          "mean_reward": 1.7886972656250002,
+          "std_reward": 0.5962354878224998,
+          "min_reward": 0.0,
+          "max_reward": 1.9908593749999999,
+          "mean_length": 288.15,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.12469677734375,
+          "std_reward": 0.4424247528955274,
+          "min_reward": 0.0,
+          "max_reward": 1.993935546875,
+          "mean_length": 9731.45,
+          "episodes": 20
+        },
+        "generalization_gap": 0.9302862593127637
+      },
+      "456": {
+        "seed": 456,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_hdorl_rewdoor_deep_s456/final_model.zip",
+        "train": {
+          "mean_reward": 1.416685546875,
+          "std_reward": 0.8788330582610385,
+          "min_reward": 0.0,
+          "max_reward": 1.9919140625,
+          "mean_length": 791.65,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.05,
+          "std_reward": 0.21794494717703364,
+          "min_reward": 0.0,
+          "max_reward": 1.0,
+          "mean_length": 10240.0,
+          "episodes": 20
+        },
+        "generalization_gap": 0.9647063527186448
+      },
+      "789": {
+        "seed": 789,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_hdorl_rewdoor_deep_s789/final_model.zip",
+        "train": {
+          "mean_reward": 1.8882226562499997,
+          "std_reward": 0.43319431814833503,
+          "min_reward": 0.0,
+          "max_reward": 1.9933203124999999,
+          "mean_length": 161.5,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.1996220703125,
+          "std_reward": 0.48336545895535926,
+          "min_reward": 0.0,
+          "max_reward": 1.99244140625,
+          "mean_length": 9732.3,
+          "episodes": 20
+        },
+        "generalization_gap": 0.8942804389875565
+      },
+      "1000": {
+        "seed": 1000,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_hdorl_rewdoor_deep_s1000/final_model.zip",
+        "train": {
+          "mean_reward": 1.788978515625,
+          "std_reward": 0.5963306098717296,
+          "min_reward": 0.0,
+          "max_reward": 1.995078125,
+          "mean_length": 287.35,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.3245869140625,
+          "std_reward": 0.48009832770925004,
+          "min_reward": 0.0,
+          "max_reward": 1.99173828125,
+          "mean_length": 9732.7,
+          "episodes": 20
+        },
+        "generalization_gap": 0.8185629893106336
+      },
+      "2024": {
+        "seed": 2024,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_hdorl_rewdoor_deep_s2024/final_model.zip",
+        "train": {
+          "mean_reward": 1.6172128906250003,
+          "std_reward": 0.6641232098024502,
+          "min_reward": 0.0,
+          "max_reward": 1.9933203124999999,
+          "mean_length": 662.15,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.17471874999999998,
+          "std_reward": 0.48046845934950555,
+          "min_reward": 0.0,
+          "max_reward": 1.994375,
+          "mean_length": 9731.2,
+          "episodes": 20
+        },
+        "generalization_gap": 0.891963048889329
+      },
+      "2025": {
+        "seed": 2025,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_hdorl_rewdoor_deep_s2025/final_model.zip",
+        "train": {
+          "mean_reward": 1.8138554687500004,
+          "std_reward": 0.5272563378218563,
+          "min_reward": 0.0,
+          "max_reward": 1.9915625000000001,
+          "mean_length": 287.7,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.52459130859375,
+          "std_reward": 0.48546115590869654,
+          "min_reward": 0.0,
+          "max_reward": 1.991826171875,
+          "mean_length": 9732.65,
+          "episodes": 20
+        },
+        "generalization_gap": 0.7107865992458227
+      },
+      "2026": {
+        "seed": 2026,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_hdorl_rewdoor_deep_s2026/final_model.zip",
+        "train": {
+          "mean_reward": 1.838873046875,
+          "std_reward": 0.47347797860213187,
+          "min_reward": 0.0,
+          "max_reward": 1.9915625000000001,
+          "mean_length": 287.65,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.37354541015625,
+          "std_reward": 0.7191381629050492,
+          "min_reward": 0.0,
+          "max_reward": 1.990947265625,
+          "mean_length": 8720.55,
+          "episodes": 20
+        },
+        "generalization_gap": 0.79686177314358
+      },
+      "3141": {
+        "seed": 3141,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_hdorl_rewdoor_deep_s3141/final_model.zip",
+        "train": {
+          "mean_reward": 1.6404023437500002,
+          "std_reward": 0.6291411681664231,
+          "min_reward": 0.0,
+          "max_reward": 1.992265625,
+          "mean_length": 667.3,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.05,
+          "std_reward": 0.21794494717703367,
+          "min_reward": 0.0,
+          "max_reward": 1.0,
+          "mean_length": 10240.0,
+          "episodes": 20
+        },
+        "generalization_gap": 0.9695196729079899
+      },
+      "9999": {
+        "seed": 9999,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_hdorl_rewdoor_deep_s9999/final_model.zip",
+        "train": {
+          "mean_reward": 1.4910527343750002,
+          "std_reward": 0.768823836138593,
+          "min_reward": 0.0,
+          "max_reward": 1.9915625000000001,
+          "mean_length": 793.45,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.398330078125,
+          "std_reward": 0.796660289575945,
+          "min_reward": 0.0,
+          "max_reward": 1.992529296875,
+          "mean_length": 8211.0,
+          "episodes": 20
+        },
+        "generalization_gap": 0.7328531252169518
+      }
+    },
+    "aggregate": {
+      "mean_train_reward": 1.7072044921875,
+      "std_train_reward": 0.15812402534047104,
+      "mean_test_reward": 0.28435488281249993,
+      "std_test_reward": 0.19714712896291164,
+      "mean_gen_gap": 0.8361142940835938,
+      "std_gen_gap": 0.1115896772014287
+    }
+  }
+]

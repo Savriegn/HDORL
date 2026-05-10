@@ -1,0 +1,56 @@
+# Default Hyperparameters for HDORL
+
+# Environment
+env:
+  game: "golddigger"  # GVGAI game name
+  local_size: 5       # Local observation: 5x5 tiles = 50×50 pixels
+  tile_size: 10       # Pixels per tile (GVGAI standard)
+  # Global observation follows DORL (Hu et al., 2023):
+  # Size = (2h - tile_size) × (2w - tile_size) where h,w = screen dimensions
+  # Avatar is always centered; entire screen always visible
+  
+# Architecture
+model:
+  type: "hdorl"       # "hdorl" or "dorl"
+  subgoal_dim: 64     # Manager output dimension
+  features_dim: 64    # FC output = 64 (paper: "512 × 64")
+  adaptive_pool_size: 7  # Spatial output after AdaptiveAvgPool2d (handles variable global)
+  net_arch: []        # No extra MLP layers between extractor and action/value heads
+  manager:
+    conv_channels: [32, 64]
+    fc_hidden: 256
+  worker:
+    conv_channels: [32]  # Single layer [32,k=3,s=1] per DORL paper
+    fc_hidden: 256
+
+# PPO Hyperparameters
+# Table IV of Hu et al. (2023) + SB3 defaults (paper ref [22])
+ppo:
+  learning_rate: 3e-4   # Table IV
+  n_steps: 2048         # Table IV (rollout length)
+  batch_size: 64        # SB3 default
+  n_epochs: 10          # SB3 default
+  gamma: 0.99           # Table IV / SB3 default
+  gae_lambda: 0.95      # SB3 default
+  clip_range: 0.2       # SB3 default
+  ent_coef: 0.0         # SB3 default
+  vf_coef: 0.5          # SB3 default
+  max_grad_norm: 0.5    # SB3 default
+  
+# Training
+training:
+  total_timesteps: 1_000_000
+  n_envs: 8           # Vectorized environments
+  seed: 42
+  log_interval: 10
+  save_freq: 100_000
+  
+# Evaluation
+evaluation:
+  n_eval_episodes: 100
+  eval_freq: 50_000
+  
+# Logging
+logging:
+  tensorboard: true
+  log_dir: "experiments"

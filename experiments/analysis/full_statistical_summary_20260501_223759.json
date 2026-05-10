@@ -1,0 +1,584 @@
+{
+  "timestamp": "20260501_223759",
+  "config": {
+    "alpha": 0.05,
+    "n_bootstrap": 10000,
+    "rng_seed": 20260501,
+    "bh_fdr_q": 0.05,
+    "bh_fdr_implementation": "scipy.stats.false_discovery_control(method='bh')",
+    "bootstrap_method": "percentile",
+    "bootstrap_citation": "Agarwal et al. 2021, Section A.5",
+    "prob_improvement_citation": "Agarwal et al. 2021, Equation A.2",
+    "paired_t_wilcoxon_citation": "Henderson et al. 2018",
+    "bh_fdr_citation": "Benjamini & Hochberg 1995"
+  },
+  "input_files": {
+    "phase1": "/home/pandzephyr/Documents/Thesis/code/experiments/evaluations/evaluation_20260216_203226.json",
+    "phase2_baseline": "/home/pandzephyr/Documents/Thesis/code/experiments/phase2_evaluations/phase2_eval_20260315_235441.json",
+    "ablation3": "/home/pandzephyr/Documents/Thesis/code/experiments/phase2_evaluations/phase2_eval_20260321_141933.json",
+    "zero_subgoal": "/home/pandzephyr/Documents/Thesis/code/experiments/phase2_evaluations/zero_subgoal_20260323_200814.json"
+  },
+  "results": [
+    {
+      "name": "phase1__aliens__test_reward",
+      "family": "(a) Phase 1 between-architecture",
+      "n": 5,
+      "a_label": "HDORL",
+      "b_label": "DORL",
+      "a_mean": 29.380000000000003,
+      "a_sd": 2.9751143768862995,
+      "b_mean": 32.20333333333333,
+      "b_sd": 5.076968693138761,
+      "diff_mean": -2.823333333333332,
+      "diff_sd": 7.105676525770709,
+      "paired_t": {
+        "t": -0.8884678655970275,
+        "p": 0.42448950666457924,
+        "q_bh": 0.42448950666457924
+      },
+      "wilcoxon": {
+        "W": 3.0,
+        "p": 0.3125,
+        "q_bh": 0.3125
+      },
+      "shapiro_on_diff": {
+        "W": 0.8294283382137859,
+        "p": 0.13775323084605162
+      },
+      "cohens_d_z": -0.39733490865982,
+      "cohens_d_z_label": "small",
+      "ci95_mean_diff_analytical": [
+        -11.646196058264422,
+        5.999529391597758
+      ],
+      "ci95_mean_diff_bootstrap_percentile": [
+        -8.146666666666665,
+        2.500000000000001
+      ],
+      "wins_a": 2,
+      "wins_b": 3,
+      "ties": 0,
+      "sign_test_p": 1.0,
+      "prob_improvement": {
+        "P": 0.32,
+        "ci95": [
+          0.0,
+          0.8
+        ],
+        "significant_per_agarwal": false,
+        "meaningful_per_agarwal": false
+      },
+      "bh_fdr_paired_t_q05": false,
+      "bh_fdr_wilcoxon_q05": false
+    },
+    {
+      "name": "phase1__zelda__test_reward",
+      "family": "(a) Phase 1 between-architecture",
+      "n": 5,
+      "a_label": "HDORL",
+      "b_label": "DORL",
+      "a_mean": -0.89,
+      "a_sd": 0.12616127245183711,
+      "b_mean": -0.7833333333333334,
+      "b_sd": 0.16414763002993504,
+      "diff_mean": -0.10666666666666665,
+      "diff_sd": 0.17503967804154832,
+      "paired_t": {
+        "t": -1.3626277211465312,
+        "p": 0.244673218190452,
+        "q_bh": 0.42448950666457924
+      },
+      "wilcoxon": {
+        "W": 3.0,
+        "p": 0.3125,
+        "q_bh": 0.3125
+      },
+      "shapiro_on_diff": {
+        "W": 0.8629417814033671,
+        "p": 0.23900418457882405
+      },
+      "cohens_d_z": -0.6093856425018543,
+      "cohens_d_z_label": "medium",
+      "ci95_mean_diff_analytical": [
+        -0.32400713314803514,
+        0.11067379981470186
+      ],
+      "ci95_mean_diff_bootstrap_percentile": [
+        -0.25666666666666665,
+        0.01666666666666672
+      ],
+      "wins_a": 2,
+      "wins_b": 3,
+      "ties": 0,
+      "sign_test_p": 1.0,
+      "prob_improvement": {
+        "P": 0.32,
+        "ci95": [
+          0.0,
+          0.6809999999999855
+        ],
+        "significant_per_agarwal": false,
+        "meaningful_per_agarwal": false
+      },
+      "bh_fdr_paired_t_q05": false,
+      "bh_fdr_wilcoxon_q05": false
+    },
+    {
+      "name": "phase1__sokoban__test_reward",
+      "family": "(a) Phase 1 between-architecture",
+      "n": 0,
+      "a_label": "HDORL",
+      "b_label": "DORL",
+      "no_data": true,
+      "note": "Insufficient paired data (NaN/None in source JSON)."
+    },
+    {
+      "name": "phase2__obstacles__test_reward",
+      "family": "(b) Phase 2 baseline between-architecture",
+      "n": 10,
+      "a_label": "HDORL",
+      "b_label": "DORL",
+      "a_mean": 2.5499999999999896,
+      "a_sd": 0.0,
+      "b_mean": 2.52603789062499,
+      "b_sd": 0.07696939518077678,
+      "diff_mean": 0.023962109374999853,
+      "diff_sd": 0.07696939518077678,
+      "paired_t": {
+        "t": 0.9844801688918324,
+        "p": 0.3506037812766575,
+        "q_bh": 1.0
+      },
+      "wilcoxon": {
+        "W": 1.0,
+        "p": 1.0,
+        "q_bh": 1.0
+      },
+      "shapiro_on_diff": {
+        "W": 0.3747316320117672,
+        "p": 1.2745485147923495e-07
+      },
+      "cohens_d_z": 0.3113199644965435,
+      "cohens_d_z_label": "small",
+      "ci95_mean_diff_analytical": [
+        -0.031098479015954007,
+        0.07902269776595372
+      ],
+      "ci95_mean_diff_bootstrap_percentile": [
+        -0.0010136718750001438,
+        0.0728999999999997
+      ],
+      "wins_a": 1,
+      "wins_b": 1,
+      "ties": 8,
+      "sign_test_p": 1.0,
+      "bh_fdr_paired_t_q05": false,
+      "bh_fdr_wilcoxon_q05": false
+    },
+    {
+      "name": "phase2__doorkey__test_reward",
+      "family": "(b) Phase 2 baseline between-architecture",
+      "n": 10,
+      "a_label": "HDORL",
+      "b_label": "DORL",
+      "a_mean": 0.005,
+      "a_sd": 0.0105409255338946,
+      "b_mean": 0.005,
+      "b_sd": 0.010540925533894598,
+      "diff_mean": 0.0,
+      "diff_sd": 0.01666666666666667,
+      "paired_t": {
+        "t": 0.0,
+        "p": 1.0,
+        "q_bh": 1.0
+      },
+      "wilcoxon": {
+        "W": 5.0,
+        "p": 1.0,
+        "q_bh": 1.0
+      },
+      "shapiro_on_diff": {
+        "W": 0.8148397633016432,
+        "p": 0.02194779011724865
+      },
+      "cohens_d_z": 0.0,
+      "cohens_d_z_label": "negligible",
+      "ci95_mean_diff_analytical": [
+        -0.011922615099511081,
+        0.011922615099511081
+      ],
+      "ci95_mean_diff_bootstrap_percentile": [
+        -0.01,
+        0.01
+      ],
+      "wins_a": 2,
+      "wins_b": 2,
+      "ties": 6,
+      "sign_test_p": 1.0,
+      "bh_fdr_paired_t_q05": false,
+      "bh_fdr_wilcoxon_q05": false
+    },
+    {
+      "name": "phase2__multiroom__test_reward",
+      "family": "(b) Phase 2 baseline between-architecture",
+      "n": 10,
+      "a_label": "HDORL",
+      "b_label": "DORL",
+      "a_mean": 0.0,
+      "a_sd": 0.0,
+      "b_mean": 0.0,
+      "b_sd": 0.0,
+      "diff_mean": 0.0,
+      "diff_sd": 0.0,
+      "paired_t": {
+        "t": NaN,
+        "p": NaN,
+        "q_bh": 1.0
+      },
+      "wilcoxon": {
+        "W": NaN,
+        "p": 1.0,
+        "q_bh": 1.0
+      },
+      "shapiro_on_diff": {
+        "W": NaN,
+        "p": NaN
+      },
+      "cohens_d_z": null,
+      "cohens_d_z_label": null,
+      "ci95_mean_diff_analytical": [
+        0.0,
+        0.0
+      ],
+      "ci95_mean_diff_bootstrap_percentile": [
+        0.0,
+        0.0
+      ],
+      "wins_a": 0,
+      "wins_b": 0,
+      "ties": 10,
+      "sign_test_p": 1.0,
+      "bh_fdr_paired_t_q05": false,
+      "bh_fdr_wilcoxon_q05": false
+    },
+    {
+      "name": "phase2__obstacles__gap_difference",
+      "family": "(c) Phase 2 generalisation-gap difference",
+      "n": 10,
+      "a_label": "HDORL gap",
+      "b_label": "DORL gap",
+      "a_mean": -1.1209437499999888,
+      "a_sd": 0.002984399541783904,
+      "b_mean": -1.114437890624989,
+      "b_sd": 0.09241226807638887,
+      "diff_mean": -0.006505859374999856,
+      "diff_sd": 0.09511516152677069,
+      "paired_t": {
+        "t": -0.21629920436994246,
+        "p": 0.8335775838928083,
+        "q_bh": 1.0
+      },
+      "wilcoxon": {
+        "W": 3.0,
+        "p": 1.0,
+        "q_bh": 1.0
+      },
+      "shapiro_on_diff": {
+        "W": 0.6697022373406842,
+        "p": 0.0003789971740494235
+      },
+      "cohens_d_z": -0.06839981418912637,
+      "cohens_d_z_label": "negligible",
+      "ci95_mean_diff_analytical": [
+        -0.07454714703569053,
+        0.06153542828569082
+      ],
+      "ci95_mean_diff_bootstrap_percentile": [
+        -0.06804335937499965,
+        0.04083789062500005
+      ],
+      "wins_a": 2,
+      "wins_b": 1,
+      "ties": 7,
+      "sign_test_p": 1.0,
+      "bh_fdr_paired_t_q05": false,
+      "bh_fdr_wilcoxon_q05": false
+    },
+    {
+      "name": "phase2__doorkey__gap_difference",
+      "family": "(c) Phase 2 generalisation-gap difference",
+      "n": 10,
+      "a_label": "HDORL gap",
+      "b_label": "DORL gap",
+      "a_mean": 0.0075,
+      "a_sd": 0.028987545218210144,
+      "b_mean": 0.017499999999999998,
+      "b_sd": 0.020581815058714113,
+      "diff_mean": -0.010000000000000005,
+      "diff_sd": 0.03944053188733077,
+      "paired_t": {
+        "t": -0.8017837257372736,
+        "p": 0.44333185016965987,
+        "q_bh": 1.0
+      },
+      "wilcoxon": {
+        "W": 9.0,
+        "p": 0.515625,
+        "q_bh": 1.0
+      },
+      "shapiro_on_diff": {
+        "W": 0.8828728542033526,
+        "p": 0.14076603061004161
+      },
+      "cohens_d_z": -0.2535462764185551,
+      "cohens_d_z_label": "small",
+      "ci95_mean_diff_analytical": [
+        -0.03821405686075828,
+        0.018214056860758273
+      ],
+      "ci95_mean_diff_bootstrap_percentile": [
+        -0.0325,
+        0.015
+      ],
+      "wins_a": 2,
+      "wins_b": 5,
+      "ties": 3,
+      "sign_test_p": 0.453125,
+      "bh_fdr_paired_t_q05": false,
+      "bh_fdr_wilcoxon_q05": false
+    },
+    {
+      "name": "phase2__multiroom__gap_difference",
+      "family": "(c) Phase 2 generalisation-gap difference",
+      "n": 10,
+      "a_label": "HDORL gap",
+      "b_label": "DORL gap",
+      "a_mean": 0.0,
+      "a_sd": 0.0,
+      "b_mean": 0.0,
+      "b_sd": 0.0,
+      "diff_mean": 0.0,
+      "diff_sd": 0.0,
+      "paired_t": {
+        "t": NaN,
+        "p": NaN,
+        "q_bh": 1.0
+      },
+      "wilcoxon": {
+        "W": NaN,
+        "p": 1.0,
+        "q_bh": 1.0
+      },
+      "shapiro_on_diff": {
+        "W": NaN,
+        "p": NaN
+      },
+      "cohens_d_z": null,
+      "cohens_d_z_label": null,
+      "ci95_mean_diff_analytical": [
+        0.0,
+        0.0
+      ],
+      "ci95_mean_diff_bootstrap_percentile": [
+        0.0,
+        0.0
+      ],
+      "wins_a": 0,
+      "wins_b": 0,
+      "ties": 10,
+      "sign_test_p": 1.0,
+      "bh_fdr_paired_t_q05": false,
+      "bh_fdr_wilcoxon_q05": false
+    },
+    {
+      "name": "ablation3__doorkey__train",
+      "family": "(d) Ablation 3 cross-complexity",
+      "n": 10,
+      "a_label": "HDORL",
+      "b_label": "DORL",
+      "a_mean": 1.7072044921875,
+      "a_sd": 0.15812402534047104,
+      "b_mean": 1.6822818359374998,
+      "b_sd": 0.24240397988345805,
+      "diff_mean": 0.024922656250000074,
+      "diff_sd": 0.2820384279950025,
+      "paired_t": {
+        "t": 0.2794383717555948,
+        "p": 0.7862239596553898,
+        "q_bh": 0.7862239596553898
+      },
+      "wilcoxon": {
+        "W": 27.0,
+        "p": 1.0,
+        "q_bh": 1.0
+      },
+      "shapiro_on_diff": {
+        "W": 0.9111904561007759,
+        "p": 0.2892687259196626
+      },
+      "cohens_d_z": 0.08836617203965441,
+      "cohens_d_z_label": "negligible",
+      "ci95_mean_diff_analytical": [
+        -0.17683548096533502,
+        0.22668079346533515
+      ],
+      "ci95_mean_diff_bootstrap_percentile": [
+        -0.13416161132812515,
+        0.2037037011718752
+      ],
+      "wins_a": 5,
+      "wins_b": 5,
+      "ties": 0,
+      "sign_test_p": 1.0,
+      "prob_improvement": {
+        "P": 0.51,
+        "ci95": [
+          0.23,
+          0.78
+        ],
+        "significant_per_agarwal": false,
+        "meaningful_per_agarwal": false
+      },
+      "bh_fdr_paired_t_q05": false,
+      "bh_fdr_wilcoxon_q05": false
+    },
+    {
+      "name": "ablation3__doorkey__test",
+      "family": "(d) Ablation 3 cross-complexity",
+      "n": 10,
+      "a_label": "HDORL",
+      "b_label": "DORL",
+      "a_mean": 0.28435488281249993,
+      "a_sd": 0.19714712896291164,
+      "b_mean": 0.224527587890625,
+      "b_sd": 0.19893514258837924,
+      "diff_mean": 0.059827294921874996,
+      "diff_sd": 0.2931502146027197,
+      "paired_t": {
+        "t": 0.6453705601278287,
+        "p": 0.5347917592761514,
+        "q_bh": 0.7862239596553898
+      },
+      "wilcoxon": {
+        "W": 22.0,
+        "p": 0.625,
+        "q_bh": 1.0
+      },
+      "shapiro_on_diff": {
+        "W": 0.9586932557529332,
+        "p": 0.7708752316284206
+      },
+      "cohens_d_z": 0.20408409048225865,
+      "cohens_d_z_label": "small",
+      "ci95_mean_diff_analytical": [
+        -0.14987973558096293,
+        0.2695343254247129
+      ],
+      "ci95_mean_diff_bootstrap_percentile": [
+        -0.1098261303710937,
+        0.22952185302734374
+      ],
+      "wins_a": 5,
+      "wins_b": 5,
+      "ties": 0,
+      "sign_test_p": 1.0,
+      "prob_improvement": {
+        "P": 0.59,
+        "ci95": [
+          0.32,
+          0.84
+        ],
+        "significant_per_agarwal": false,
+        "meaningful_per_agarwal": false
+      },
+      "bh_fdr_paired_t_q05": false,
+      "bh_fdr_wilcoxon_q05": false
+    },
+    {
+      "name": "analysis1__doorkey_16x16__normal_vs_zeroed",
+      "family": "(e) Analysis 1 zero-subgoal",
+      "n": 10,
+      "a_label": "Normal",
+      "b_label": "Zeroed",
+      "a_mean": 1.6204216796875002,
+      "a_sd": 0.2625707451189039,
+      "b_mean": 0.8596927734375001,
+      "b_sd": 0.33761779382145957,
+      "diff_mean": 0.7607289062500001,
+      "diff_sd": 0.2908008856725928,
+      "paired_t": {
+        "t": 8.272450821856024,
+        "p": 1.6921993956251116e-05,
+        "q_bh": 3.384398791250223e-05
+      },
+      "wilcoxon": {
+        "W": 0.0,
+        "p": 0.001953125,
+        "q_bh": 0.00390625
+      },
+      "shapiro_on_diff": {
+        "W": 0.9016620199564155,
+        "p": 0.2284750966734927
+      },
+      "cohens_d_z": 2.615978642879686,
+      "cohens_d_z_label": "large",
+      "ci95_mean_diff_analytical": [
+        0.5527024844217252,
+        0.968755328078275
+      ],
+      "ci95_mean_diff_bootstrap_percentile": [
+        0.5832893359375001,
+        0.921268857421875
+      ],
+      "wins_a": 10,
+      "wins_b": 0,
+      "ties": 0,
+      "sign_test_p": 0.001953125,
+      "bh_fdr_paired_t_q05": true,
+      "bh_fdr_wilcoxon_q05": true
+    },
+    {
+      "name": "analysis1__doorkey_32x32__normal_vs_zeroed",
+      "family": "(e) Analysis 1 zero-subgoal",
+      "n": 10,
+      "a_label": "Normal",
+      "b_label": "Zeroed",
+      "a_mean": 0.24942651367187496,
+      "a_sd": 0.19834401405827365,
+      "b_mean": 0.6011513183593751,
+      "b_sd": 0.3503146438978022,
+      "diff_mean": -0.3517248046875,
+      "diff_sd": 0.33425717012104206,
+      "paired_t": {
+        "t": -3.327532187230558,
+        "p": 0.008833720247892378,
+        "q_bh": 0.008833720247892378
+      },
+      "wilcoxon": {
+        "W": 2.0,
+        "p": 0.005859375,
+        "q_bh": 0.005859375
+      },
+      "shapiro_on_diff": {
+        "W": 0.9177941298509378,
+        "p": 0.3389239176796893
+      },
+      "cohens_d_z": -1.0522580699170418,
+      "cohens_d_z_label": "large",
+      "ci95_mean_diff_analytical": [
+        -0.5908379797037988,
+        -0.11261162967120125
+      ],
+      "ci95_mean_diff_bootstrap_percentile": [
+        -0.5534298986816404,
+        -0.17017689086914065
+      ],
+      "wins_a": 1,
+      "wins_b": 9,
+      "ties": 0,
+      "sign_test_p": 0.021484375,
+      "bh_fdr_paired_t_q05": true,
+      "bh_fdr_wilcoxon_q05": true
+    }
+  ]
+}

@@ -1,0 +1,1976 @@
+[
+  {
+    "game": "aliens",
+    "model": "dorl",
+    "train_levels": [
+      0,
+      1
+    ],
+    "n_seeds_evaluated": 5,
+    "seed_results": {
+      "1000": {
+        "seed": 1000,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/aliens_dorl_s1000/final_model.zip",
+        "train_reward_from_training": 48.74,
+        "levels": {
+          "level_0": {
+            "mean_reward": 42.3,
+            "std_reward": 17.60994037468611,
+            "min_reward": 10.0,
+            "max_reward": 68.0,
+            "success_rate": 0.25,
+            "mean_length": 500.05,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_1": {
+            "mean_reward": 46.5,
+            "std_reward": 13.147243057006285,
+            "min_reward": 16.0,
+            "max_reward": 62.0,
+            "success_rate": 0.25,
+            "mean_length": 591.75,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_2": {
+            "mean_reward": 49.3,
+            "std_reward": 9.742176348229384,
+            "min_reward": 22.0,
+            "max_reward": 60.0,
+            "success_rate": 0.15,
+            "mean_length": 740.5,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_3": {
+            "mean_reward": 17.55,
+            "std_reward": 12.391428489080667,
+            "min_reward": 1.0,
+            "max_reward": 38.0,
+            "success_rate": 0.0,
+            "mean_length": 410.1,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_4": {
+            "mean_reward": 39.95,
+            "std_reward": 11.783356907095701,
+            "min_reward": 16.0,
+            "max_reward": 55.0,
+            "success_rate": 0.0,
+            "mean_length": 507.2,
+            "episodes": 20,
+            "is_train": false
+          }
+        },
+        "avg_train_reward": 44.4,
+        "avg_test_reward": 35.6,
+        "generalization_gap": 0.19819819819819814
+      },
+      "42": {
+        "seed": 42,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/aliens_dorl_s42/final_model.zip",
+        "train_reward_from_training": 48.52,
+        "levels": {
+          "level_0": {
+            "mean_reward": 54.05,
+            "std_reward": 11.329055565226962,
+            "min_reward": 20.0,
+            "max_reward": 66.0,
+            "success_rate": 0.15,
+            "mean_length": 679.85,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_1": {
+            "mean_reward": 44.35,
+            "std_reward": 13.606156694673187,
+            "min_reward": 12.0,
+            "max_reward": 61.0,
+            "success_rate": 0.0,
+            "mean_length": 632.9,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_2": {
+            "mean_reward": 49.95,
+            "std_reward": 12.95559724597828,
+            "min_reward": 21.0,
+            "max_reward": 65.0,
+            "success_rate": 0.25,
+            "mean_length": 665.65,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_3": {
+            "mean_reward": 19.2,
+            "std_reward": 11.07971118757163,
+            "min_reward": 1.0,
+            "max_reward": 37.0,
+            "success_rate": 0.0,
+            "mean_length": 407.15,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_4": {
+            "mean_reward": 40.85,
+            "std_reward": 9.285876372211725,
+            "min_reward": 17.0,
+            "max_reward": 55.0,
+            "success_rate": 0.0,
+            "mean_length": 641.15,
+            "episodes": 20,
+            "is_train": false
+          }
+        },
+        "avg_train_reward": 49.2,
+        "avg_test_reward": 36.666666666666664,
+        "generalization_gap": 0.25474254742547436
+      },
+      "123": {
+        "seed": 123,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/aliens_dorl_s123/final_model.zip",
+        "train_reward_from_training": 47.65,
+        "levels": {
+          "level_0": {
+            "mean_reward": 53.9,
+            "std_reward": 12.848735346328837,
+            "min_reward": 16.0,
+            "max_reward": 68.0,
+            "success_rate": 0.25,
+            "mean_length": 642.55,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_1": {
+            "mean_reward": 40.05,
+            "std_reward": 12.3064007735812,
+            "min_reward": 18.0,
+            "max_reward": 68.0,
+            "success_rate": 0.05,
+            "mean_length": 489.75,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_2": {
+            "mean_reward": 48.9,
+            "std_reward": 9.475758544834287,
+            "min_reward": 25.0,
+            "max_reward": 61.0,
+            "success_rate": 0.05,
+            "mean_length": 669.9,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_3": {
+            "mean_reward": 18.15,
+            "std_reward": 13.21845301084813,
+            "min_reward": -1.0,
+            "max_reward": 40.0,
+            "success_rate": 0.05,
+            "mean_length": 437.0,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_4": {
+            "mean_reward": 38.65,
+            "std_reward": 8.990411558988832,
+            "min_reward": 20.0,
+            "max_reward": 51.0,
+            "success_rate": 0.0,
+            "mean_length": 595.05,
+            "episodes": 20,
+            "is_train": false
+          }
+        },
+        "avg_train_reward": 46.974999999999994,
+        "avg_test_reward": 35.23333333333333,
+        "generalization_gap": 0.2499556501685294
+      },
+      "456": {
+        "seed": 456,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/aliens_dorl_s456/final_model.zip",
+        "train_reward_from_training": 47.43,
+        "levels": {
+          "level_0": {
+            "mean_reward": 48.45,
+            "std_reward": 11.421361565067452,
+            "min_reward": 19.0,
+            "max_reward": 63.0,
+            "success_rate": 0.1,
+            "mean_length": 655.75,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_1": {
+            "mean_reward": 41.05,
+            "std_reward": 12.060161690458383,
+            "min_reward": 18.0,
+            "max_reward": 60.0,
+            "success_rate": 0.0,
+            "mean_length": 579.3,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_2": {
+            "mean_reward": 29.4,
+            "std_reward": 11.302212172844747,
+            "min_reward": 11.0,
+            "max_reward": 48.0,
+            "success_rate": 0.0,
+            "mean_length": 447.85,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_3": {
+            "mean_reward": 19.7,
+            "std_reward": 10.88622983406101,
+            "min_reward": -1.0,
+            "max_reward": 37.0,
+            "success_rate": 0.0,
+            "mean_length": 424.25,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_4": {
+            "mean_reward": 34.95,
+            "std_reward": 12.220781480740092,
+            "min_reward": 10.0,
+            "max_reward": 48.0,
+            "success_rate": 0.0,
+            "mean_length": 541.3,
+            "episodes": 20,
+            "is_train": false
+          }
+        },
+        "avg_train_reward": 44.75,
+        "avg_test_reward": 28.016666666666666,
+        "generalization_gap": 0.3739292364990689
+      },
+      "789": {
+        "seed": 789,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/aliens_dorl_s789/final_model.zip",
+        "train_reward_from_training": 46.07,
+        "levels": {
+          "level_0": {
+            "mean_reward": 38.0,
+            "std_reward": 17.475697410976192,
+            "min_reward": 11.0,
+            "max_reward": 59.0,
+            "success_rate": 0.0,
+            "mean_length": 549.6,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_1": {
+            "mean_reward": 30.75,
+            "std_reward": 12.906878011355031,
+            "min_reward": 13.0,
+            "max_reward": 51.0,
+            "success_rate": 0.0,
+            "mean_length": 480.4,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_2": {
+            "mean_reward": 32.6,
+            "std_reward": 10.475686135046239,
+            "min_reward": 9.0,
+            "max_reward": 49.0,
+            "success_rate": 0.0,
+            "mean_length": 554.7,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_3": {
+            "mean_reward": 16.6,
+            "std_reward": 11.16422858956229,
+            "min_reward": 2.0,
+            "max_reward": 35.0,
+            "success_rate": 0.0,
+            "mean_length": 405.4,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_4": {
+            "mean_reward": 27.3,
+            "std_reward": 11.349449325848369,
+            "min_reward": 7.0,
+            "max_reward": 40.0,
+            "success_rate": 0.0,
+            "mean_length": 499.5,
+            "episodes": 20,
+            "is_train": false
+          }
+        },
+        "avg_train_reward": 34.375,
+        "avg_test_reward": 25.5,
+        "generalization_gap": 0.2581818181818182
+      }
+    },
+    "aggregate": {
+      "n_seeds": 5,
+      "mean_train_reward": 43.94,
+      "std_train_reward": 5.684095134671833,
+      "mean_test_reward": 32.20333333333333,
+      "std_test_reward": 5.076968693138761,
+      "mean_gen_gap": 0.2670014900946178,
+      "std_gen_gap": 0.06458727597932726,
+      "per_level": {
+        "level_0": {
+          "mean_reward": 47.339999999999996,
+          "std_reward_across_seeds": 7.105051020224978,
+          "mean_success_rate": 0.15,
+          "mean_length": 605.56,
+          "n_seeds": 5,
+          "is_train": true
+        },
+        "level_1": {
+          "mean_reward": 40.54,
+          "std_reward_across_seeds": 6.049421459941438,
+          "mean_success_rate": 0.06,
+          "mean_length": 554.8199999999999,
+          "n_seeds": 5,
+          "is_train": true
+        },
+        "level_2": {
+          "mean_reward": 42.03,
+          "std_reward_across_seeds": 10.13925539672416,
+          "mean_success_rate": 0.09,
+          "mean_length": 615.72,
+          "n_seeds": 5,
+          "is_train": false
+        },
+        "level_3": {
+          "mean_reward": 18.24,
+          "std_reward_across_seeds": 1.247697880097581,
+          "mean_success_rate": 0.01,
+          "mean_length": 416.78000000000003,
+          "n_seeds": 5,
+          "is_train": false
+        },
+        "level_4": {
+          "mean_reward": 36.34000000000001,
+          "std_reward_across_seeds": 5.530867924657033,
+          "mean_success_rate": 0.0,
+          "mean_length": 556.8399999999999,
+          "n_seeds": 5,
+          "is_train": false
+        }
+      }
+    },
+    "best_seed": 42,
+    "best_seed_reward": 49.2
+  },
+  {
+    "game": "aliens",
+    "model": "hdorl",
+    "train_levels": [
+      0,
+      1
+    ],
+    "n_seeds_evaluated": 5,
+    "seed_results": {
+      "1000": {
+        "seed": 1000,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/aliens_hdorl_s1000/final_model.zip",
+        "train_reward_from_training": 49.2,
+        "levels": {
+          "level_0": {
+            "mean_reward": 43.6,
+            "std_reward": 12.273548794053006,
+            "min_reward": 20.0,
+            "max_reward": 62.0,
+            "success_rate": 0.0,
+            "mean_length": 635.95,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_1": {
+            "mean_reward": 39.75,
+            "std_reward": 14.892531685378414,
+            "min_reward": 15.0,
+            "max_reward": 60.0,
+            "success_rate": 0.0,
+            "mean_length": 549.4,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_2": {
+            "mean_reward": 41.0,
+            "std_reward": 13.48703080740902,
+            "min_reward": 10.0,
+            "max_reward": 59.0,
+            "success_rate": 0.0,
+            "mean_length": 542.95,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_3": {
+            "mean_reward": 17.0,
+            "std_reward": 11.171392035015153,
+            "min_reward": 1.0,
+            "max_reward": 39.0,
+            "success_rate": 0.0,
+            "mean_length": 371.7,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_4": {
+            "mean_reward": 29.3,
+            "std_reward": 10.696261028976433,
+            "min_reward": 4.0,
+            "max_reward": 51.0,
+            "success_rate": 0.0,
+            "mean_length": 466.15,
+            "episodes": 20,
+            "is_train": false
+          }
+        },
+        "avg_train_reward": 41.675,
+        "avg_test_reward": 29.099999999999998,
+        "generalization_gap": 0.3017396520695861
+      },
+      "789": {
+        "seed": 789,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/aliens_hdorl_s789/final_model.zip",
+        "train_reward_from_training": 44.49,
+        "levels": {
+          "level_0": {
+            "mean_reward": 37.7,
+            "std_reward": 9.960421677820673,
+            "min_reward": 20.0,
+            "max_reward": 54.0,
+            "success_rate": 0.0,
+            "mean_length": 609.5,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_1": {
+            "mean_reward": 35.35,
+            "std_reward": 12.811225546371432,
+            "min_reward": 12.0,
+            "max_reward": 52.0,
+            "success_rate": 0.0,
+            "mean_length": 498.6,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_2": {
+            "mean_reward": 40.45,
+            "std_reward": 11.547618802160038,
+            "min_reward": 22.0,
+            "max_reward": 61.0,
+            "success_rate": 0.0,
+            "mean_length": 558.15,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_3": {
+            "mean_reward": 19.35,
+            "std_reward": 10.436833811075081,
+            "min_reward": -1.0,
+            "max_reward": 35.0,
+            "success_rate": 0.0,
+            "mean_length": 447.55,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_4": {
+            "mean_reward": 30.65,
+            "std_reward": 14.792819203924585,
+            "min_reward": 6.0,
+            "max_reward": 52.0,
+            "success_rate": 0.0,
+            "mean_length": 442.75,
+            "episodes": 20,
+            "is_train": false
+          }
+        },
+        "avg_train_reward": 36.525000000000006,
+        "avg_test_reward": 30.150000000000002,
+        "generalization_gap": 0.17453798767967152
+      },
+      "456": {
+        "seed": 456,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/aliens_hdorl_s456/final_model.zip",
+        "train_reward_from_training": 43.81,
+        "levels": {
+          "level_0": {
+            "mean_reward": 36.35,
+            "std_reward": 17.34437949308075,
+            "min_reward": 10.0,
+            "max_reward": 63.0,
+            "success_rate": 0.0,
+            "mean_length": 467.45,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_1": {
+            "mean_reward": 25.3,
+            "std_reward": 10.53138167573467,
+            "min_reward": 7.0,
+            "max_reward": 50.0,
+            "success_rate": 0.0,
+            "mean_length": 369.15,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_2": {
+            "mean_reward": 46.5,
+            "std_reward": 12.134661099511597,
+            "min_reward": 17.0,
+            "max_reward": 59.0,
+            "success_rate": 0.0,
+            "mean_length": 637.7,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_3": {
+            "mean_reward": 18.15,
+            "std_reward": 12.321830221196851,
+            "min_reward": 2.0,
+            "max_reward": 37.0,
+            "success_rate": 0.0,
+            "mean_length": 376.15,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_4": {
+            "mean_reward": 33.95,
+            "std_reward": 11.723800578310772,
+            "min_reward": 11.0,
+            "max_reward": 49.0,
+            "success_rate": 0.0,
+            "mean_length": 553.4,
+            "episodes": 20,
+            "is_train": false
+          }
+        },
+        "avg_train_reward": 30.825000000000003,
+        "avg_test_reward": 32.86666666666667,
+        "generalization_gap": -0.06623411732900776
+      },
+      "42": {
+        "seed": 42,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/aliens_hdorl_s42/final_model.zip",
+        "train_reward_from_training": 43.31,
+        "levels": {
+          "level_0": {
+            "mean_reward": 34.8,
+            "std_reward": 12.408061895396878,
+            "min_reward": 5.0,
+            "max_reward": 52.0,
+            "success_rate": 0.0,
+            "mean_length": 445.0,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_1": {
+            "mean_reward": 38.4,
+            "std_reward": 16.457217261736567,
+            "min_reward": 9.0,
+            "max_reward": 60.0,
+            "success_rate": 0.0,
+            "mean_length": 458.7,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_2": {
+            "mean_reward": 29.9,
+            "std_reward": 12.238872497088938,
+            "min_reward": 3.0,
+            "max_reward": 49.0,
+            "success_rate": 0.0,
+            "mean_length": 505.85,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_3": {
+            "mean_reward": 21.8,
+            "std_reward": 10.665833300778706,
+            "min_reward": 3.0,
+            "max_reward": 37.0,
+            "success_rate": 0.0,
+            "mean_length": 430.65,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_4": {
+            "mean_reward": 38.6,
+            "std_reward": 11.442901729893515,
+            "min_reward": 21.0,
+            "max_reward": 59.0,
+            "success_rate": 0.1,
+            "mean_length": 543.2,
+            "episodes": 20,
+            "is_train": false
+          }
+        },
+        "avg_train_reward": 36.599999999999994,
+        "avg_test_reward": 30.099999999999998,
+        "generalization_gap": 0.17759562841530047
+      },
+      "123": {
+        "seed": 123,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/aliens_hdorl_s123/final_model.zip",
+        "train_reward_from_training": 41.69,
+        "levels": {
+          "level_0": {
+            "mean_reward": 42.35,
+            "std_reward": 12.76430569988043,
+            "min_reward": 16.0,
+            "max_reward": 57.0,
+            "success_rate": 0.05,
+            "mean_length": 606.65,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_1": {
+            "mean_reward": 35.7,
+            "std_reward": 11.632282665066217,
+            "min_reward": 12.0,
+            "max_reward": 52.0,
+            "success_rate": 0.0,
+            "mean_length": 550.3,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_2": {
+            "mean_reward": 25.1,
+            "std_reward": 9.26228913390205,
+            "min_reward": 11.0,
+            "max_reward": 44.0,
+            "success_rate": 0.0,
+            "mean_length": 435.25,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_3": {
+            "mean_reward": 15.95,
+            "std_reward": 12.882061170480444,
+            "min_reward": -1.0,
+            "max_reward": 43.0,
+            "success_rate": 0.05,
+            "mean_length": 368.05,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_4": {
+            "mean_reward": 33.0,
+            "std_reward": 11.85748708622531,
+            "min_reward": 12.0,
+            "max_reward": 54.0,
+            "success_rate": 0.05,
+            "mean_length": 527.35,
+            "episodes": 20,
+            "is_train": false
+          }
+        },
+        "avg_train_reward": 39.025000000000006,
+        "avg_test_reward": 24.683333333333334,
+        "generalization_gap": 0.3674994661541748
+      }
+    },
+    "aggregate": {
+      "n_seeds": 5,
+      "mean_train_reward": 36.93,
+      "std_train_reward": 4.013975585376671,
+      "mean_test_reward": 29.380000000000003,
+      "std_test_reward": 2.9751143768862995,
+      "mean_gen_gap": 0.19102772339794502,
+      "std_gen_gap": 0.16585791690142257,
+      "per_level": {
+        "level_0": {
+          "mean_reward": 38.959999999999994,
+          "std_reward_across_seeds": 3.8316771784689805,
+          "mean_success_rate": 0.01,
+          "mean_length": 552.9100000000001,
+          "n_seeds": 5,
+          "is_train": true
+        },
+        "level_1": {
+          "mean_reward": 34.9,
+          "std_reward_across_seeds": 5.673953648030622,
+          "mean_success_rate": 0.0,
+          "mean_length": 485.23,
+          "n_seeds": 5,
+          "is_train": true
+        },
+        "level_2": {
+          "mean_reward": 36.589999999999996,
+          "std_reward_across_seeds": 8.793918353043766,
+          "mean_success_rate": 0.0,
+          "mean_length": 535.98,
+          "n_seeds": 5,
+          "is_train": false
+        },
+        "level_3": {
+          "mean_reward": 18.45,
+          "std_reward_across_seeds": 2.262465469349754,
+          "mean_success_rate": 0.01,
+          "mean_length": 398.82000000000005,
+          "n_seeds": 5,
+          "is_train": false
+        },
+        "level_4": {
+          "mean_reward": 33.1,
+          "std_reward_across_seeds": 3.5855613228614573,
+          "mean_success_rate": 0.030000000000000006,
+          "mean_length": 506.57,
+          "n_seeds": 5,
+          "is_train": false
+        }
+      }
+    },
+    "best_seed": 1000,
+    "best_seed_reward": 41.675
+  },
+  {
+    "game": "zelda",
+    "model": "dorl",
+    "train_levels": [
+      0,
+      1
+    ],
+    "n_seeds_evaluated": 5,
+    "seed_results": {
+      "123": {
+        "seed": 123,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/zelda_dorl_s123/final_model.zip",
+        "train_reward_from_training": 1.28,
+        "levels": {
+          "level_0": {
+            "mean_reward": 0.4,
+            "std_reward": 1.8547236990991405,
+            "min_reward": -1.0,
+            "max_reward": 6.0,
+            "success_rate": 0.0,
+            "mean_length": 1204.4,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_1": {
+            "mean_reward": -0.8,
+            "std_reward": 0.6000000000000001,
+            "min_reward": -1.0,
+            "max_reward": 1.0,
+            "success_rate": 0.0,
+            "mean_length": 242.15,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_2": {
+            "mean_reward": -0.95,
+            "std_reward": 0.21794494717703372,
+            "min_reward": -1.0,
+            "max_reward": 0.0,
+            "success_rate": 0.0,
+            "mean_length": 585.95,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_3": {
+            "mean_reward": -0.4,
+            "std_reward": 1.1135528725660042,
+            "min_reward": -1.0,
+            "max_reward": 3.0,
+            "success_rate": 0.0,
+            "mean_length": 122.5,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_4": {
+            "mean_reward": -1.0,
+            "std_reward": 0.0,
+            "min_reward": -1.0,
+            "max_reward": -1.0,
+            "success_rate": 0.0,
+            "mean_length": 218.2,
+            "episodes": 20,
+            "is_train": false
+          }
+        },
+        "avg_train_reward": -0.2,
+        "avg_test_reward": -0.7833333333333333,
+        "generalization_gap": 2.916666666666666
+      },
+      "1000": {
+        "seed": 1000,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/zelda_dorl_s1000/final_model.zip",
+        "train_reward_from_training": 1.09,
+        "levels": {
+          "level_0": {
+            "mean_reward": 1.85,
+            "std_reward": 2.5548972582082436,
+            "min_reward": -1.0,
+            "max_reward": 6.0,
+            "success_rate": 0.0,
+            "mean_length": 1151.4,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_1": {
+            "mean_reward": -0.6,
+            "std_reward": 0.8000000000000002,
+            "min_reward": -1.0,
+            "max_reward": 1.0,
+            "success_rate": 0.0,
+            "mean_length": 250.05,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_2": {
+            "mean_reward": -1.0,
+            "std_reward": 0.0,
+            "min_reward": -1.0,
+            "max_reward": -1.0,
+            "success_rate": 0.0,
+            "mean_length": 207.0,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_3": {
+            "mean_reward": -0.1,
+            "std_reward": 1.6093476939431084,
+            "min_reward": -1.0,
+            "max_reward": 3.0,
+            "success_rate": 0.0,
+            "mean_length": 243.3,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_4": {
+            "mean_reward": -1.0,
+            "std_reward": 0.0,
+            "min_reward": -1.0,
+            "max_reward": -1.0,
+            "success_rate": 0.0,
+            "mean_length": 220.7,
+            "episodes": 20,
+            "is_train": false
+          }
+        },
+        "avg_train_reward": 0.625,
+        "avg_test_reward": -0.7000000000000001,
+        "generalization_gap": 2.12
+      },
+      "789": {
+        "seed": 789,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/zelda_dorl_s789/final_model.zip",
+        "train_reward_from_training": 0.78,
+        "levels": {
+          "level_0": {
+            "mean_reward": 2.85,
+            "std_reward": 2.3510635891017495,
+            "min_reward": -1.0,
+            "max_reward": 6.0,
+            "success_rate": 0.0,
+            "mean_length": 1664.4,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_1": {
+            "mean_reward": -0.8,
+            "std_reward": 0.6000000000000001,
+            "min_reward": -1.0,
+            "max_reward": 1.0,
+            "success_rate": 0.0,
+            "mean_length": 209.0,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_2": {
+            "mean_reward": -0.8,
+            "std_reward": 0.6000000000000001,
+            "min_reward": -1.0,
+            "max_reward": 1.0,
+            "success_rate": 0.0,
+            "mean_length": 254.5,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_3": {
+            "mean_reward": -0.4,
+            "std_reward": 1.2806248474865698,
+            "min_reward": -1.0,
+            "max_reward": 3.0,
+            "success_rate": 0.0,
+            "mean_length": 146.7,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_4": {
+            "mean_reward": -0.5,
+            "std_reward": 0.9219544457292888,
+            "min_reward": -1.0,
+            "max_reward": 2.0,
+            "success_rate": 0.0,
+            "mean_length": 421.9,
+            "episodes": 20,
+            "is_train": false
+          }
+        },
+        "avg_train_reward": 1.025,
+        "avg_test_reward": -0.5666666666666668,
+        "generalization_gap": 1.552845528455285
+      },
+      "42": {
+        "seed": 42,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/zelda_dorl_s42/final_model.zip",
+        "train_reward_from_training": 0.48,
+        "levels": {
+          "level_0": {
+            "mean_reward": 1.2,
+            "std_reward": 2.0639767440550294,
+            "min_reward": -1.0,
+            "max_reward": 6.0,
+            "success_rate": 0.0,
+            "mean_length": 1118.8,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_1": {
+            "mean_reward": -0.6,
+            "std_reward": 1.1575836902790226,
+            "min_reward": -1.0,
+            "max_reward": 4.0,
+            "success_rate": 0.0,
+            "mean_length": 426.55,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_2": {
+            "mean_reward": -0.75,
+            "std_reward": 0.6224949798994366,
+            "min_reward": -1.0,
+            "max_reward": 1.0,
+            "success_rate": 0.0,
+            "mean_length": 925.0,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_3": {
+            "mean_reward": -1.0,
+            "std_reward": 0.0,
+            "min_reward": -1.0,
+            "max_reward": -1.0,
+            "success_rate": 0.0,
+            "mean_length": 137.4,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_4": {
+            "mean_reward": -0.85,
+            "std_reward": 0.3570714214271425,
+            "min_reward": -1.0,
+            "max_reward": 0.0,
+            "success_rate": 0.0,
+            "mean_length": 181.75,
+            "episodes": 20,
+            "is_train": false
+          }
+        },
+        "avg_train_reward": 0.3,
+        "avg_test_reward": -0.8666666666666667,
+        "generalization_gap": 3.8888888888888893
+      },
+      "456": {
+        "seed": 456,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/zelda_dorl_s456/final_model.zip",
+        "train_reward_from_training": 0.27,
+        "levels": {
+          "level_0": {
+            "mean_reward": -1.0,
+            "std_reward": 0.0,
+            "min_reward": -1.0,
+            "max_reward": -1.0,
+            "success_rate": 0.0,
+            "mean_length": 153.4,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_1": {
+            "mean_reward": -0.75,
+            "std_reward": 0.6224949798994366,
+            "min_reward": -1.0,
+            "max_reward": 1.0,
+            "success_rate": 0.0,
+            "mean_length": 216.35,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_2": {
+            "mean_reward": -1.0,
+            "std_reward": 0.0,
+            "min_reward": -1.0,
+            "max_reward": -1.0,
+            "success_rate": 0.0,
+            "mean_length": 552.4,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_3": {
+            "mean_reward": -1.0,
+            "std_reward": 0.0,
+            "min_reward": -1.0,
+            "max_reward": -1.0,
+            "success_rate": 0.0,
+            "mean_length": 309.5,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_4": {
+            "mean_reward": -1.0,
+            "std_reward": 0.0,
+            "min_reward": -1.0,
+            "max_reward": -1.0,
+            "success_rate": 0.0,
+            "mean_length": 114.35,
+            "episodes": 20,
+            "is_train": false
+          }
+        },
+        "avg_train_reward": -0.875,
+        "avg_test_reward": -1.0,
+        "generalization_gap": 0.14285714285714285
+      }
+    },
+    "aggregate": {
+      "n_seeds": 5,
+      "mean_train_reward": 0.175,
+      "std_train_reward": 0.7388758353065824,
+      "mean_test_reward": -0.7833333333333334,
+      "std_test_reward": 0.16414763002993504,
+      "mean_gen_gap": 2.1242516453735965,
+      "std_gen_gap": 1.4137108410770056,
+      "per_level": {
+        "level_0": {
+          "mean_reward": 1.06,
+          "std_reward_across_seeds": 1.4600513689593253,
+          "mean_success_rate": 0.0,
+          "mean_length": 1058.48,
+          "n_seeds": 5,
+          "is_train": true
+        },
+        "level_1": {
+          "mean_reward": -0.7100000000000001,
+          "std_reward_across_seeds": 0.10246950765959602,
+          "mean_success_rate": 0.0,
+          "mean_length": 268.82,
+          "n_seeds": 5,
+          "is_train": true
+        },
+        "level_2": {
+          "mean_reward": -0.9,
+          "std_reward_across_seeds": 0.11726039399558573,
+          "mean_success_rate": 0.0,
+          "mean_length": 504.96999999999997,
+          "n_seeds": 5,
+          "is_train": false
+        },
+        "level_3": {
+          "mean_reward": -0.58,
+          "std_reward_across_seeds": 0.40249223594996214,
+          "mean_success_rate": 0.0,
+          "mean_length": 191.88,
+          "n_seeds": 5,
+          "is_train": false
+        },
+        "level_4": {
+          "mean_reward": -0.8699999999999999,
+          "std_reward_across_seeds": 0.21679483388678797,
+          "mean_success_rate": 0.0,
+          "mean_length": 231.37999999999997,
+          "n_seeds": 5,
+          "is_train": false
+        }
+      }
+    },
+    "best_seed": 789,
+    "best_seed_reward": 1.025
+  },
+  {
+    "game": "zelda",
+    "model": "hdorl",
+    "train_levels": [
+      0,
+      1
+    ],
+    "n_seeds_evaluated": 5,
+    "seed_results": {
+      "1000": {
+        "seed": 1000,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/zelda_hdorl_s1000/final_model.zip",
+        "train_reward_from_training": 0.97,
+        "levels": {
+          "level_0": {
+            "mean_reward": 4.15,
+            "std_reward": 2.080264406271472,
+            "min_reward": -1.0,
+            "max_reward": 6.0,
+            "success_rate": 0.0,
+            "mean_length": 1790.2,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_1": {
+            "mean_reward": -0.25,
+            "std_reward": 1.7571283390805579,
+            "min_reward": -1.0,
+            "max_reward": 6.0,
+            "success_rate": 0.0,
+            "mean_length": 298.45,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_2": {
+            "mean_reward": -0.8,
+            "std_reward": 0.5099019513592785,
+            "min_reward": -1.0,
+            "max_reward": 1.0,
+            "success_rate": 0.0,
+            "mean_length": 549.55,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_3": {
+            "mean_reward": -0.2,
+            "std_reward": 1.2884098726725126,
+            "min_reward": -1.0,
+            "max_reward": 3.0,
+            "success_rate": 0.0,
+            "mean_length": 236.5,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_4": {
+            "mean_reward": -1.0,
+            "std_reward": 0.0,
+            "min_reward": -1.0,
+            "max_reward": -1.0,
+            "success_rate": 0.0,
+            "mean_length": 233.35,
+            "episodes": 20,
+            "is_train": false
+          }
+        },
+        "avg_train_reward": 1.9500000000000002,
+        "avg_test_reward": -0.6666666666666666,
+        "generalization_gap": 1.3418803418803418
+      },
+      "456": {
+        "seed": 456,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/zelda_hdorl_s456/final_model.zip",
+        "train_reward_from_training": 0.96,
+        "levels": {
+          "level_0": {
+            "mean_reward": 4.7,
+            "std_reward": 2.0024984394500787,
+            "min_reward": -1.0,
+            "max_reward": 6.0,
+            "success_rate": 0.0,
+            "mean_length": 1614.6,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_1": {
+            "mean_reward": -0.35,
+            "std_reward": 1.2757350822173072,
+            "min_reward": -1.0,
+            "max_reward": 4.0,
+            "success_rate": 0.0,
+            "mean_length": 436.6,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_2": {
+            "mean_reward": -0.9,
+            "std_reward": 0.4358898943540673,
+            "min_reward": -1.0,
+            "max_reward": 1.0,
+            "success_rate": 0.0,
+            "mean_length": 430.8,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_3": {
+            "mean_reward": -1.0,
+            "std_reward": 0.0,
+            "min_reward": -1.0,
+            "max_reward": -1.0,
+            "success_rate": 0.0,
+            "mean_length": 61.95,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_4": {
+            "mean_reward": -1.0,
+            "std_reward": 0.0,
+            "min_reward": -1.0,
+            "max_reward": -1.0,
+            "success_rate": 0.0,
+            "mean_length": 216.3,
+            "episodes": 20,
+            "is_train": false
+          }
+        },
+        "avg_train_reward": 2.1750000000000003,
+        "avg_test_reward": -0.9666666666666667,
+        "generalization_gap": 1.4444444444444444
+      },
+      "789": {
+        "seed": 789,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/zelda_hdorl_s789/final_model.zip",
+        "train_reward_from_training": 0.69,
+        "levels": {
+          "level_0": {
+            "mean_reward": -1.0,
+            "std_reward": 0.0,
+            "min_reward": -1.0,
+            "max_reward": -1.0,
+            "success_rate": 0.0,
+            "mean_length": 506.4,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_1": {
+            "mean_reward": -0.65,
+            "std_reward": 1.1521718621802912,
+            "min_reward": -1.0,
+            "max_reward": 4.0,
+            "success_rate": 0.0,
+            "mean_length": 361.05,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_2": {
+            "mean_reward": -0.85,
+            "std_reward": 0.3570714214271425,
+            "min_reward": -1.0,
+            "max_reward": 0.0,
+            "success_rate": 0.0,
+            "mean_length": 976.5,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_3": {
+            "mean_reward": -1.0,
+            "std_reward": 0.0,
+            "min_reward": -1.0,
+            "max_reward": -1.0,
+            "success_rate": 0.0,
+            "mean_length": 133.8,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_4": {
+            "mean_reward": -1.0,
+            "std_reward": 0.0,
+            "min_reward": -1.0,
+            "max_reward": -1.0,
+            "success_rate": 0.0,
+            "mean_length": 292.75,
+            "episodes": 20,
+            "is_train": false
+          }
+        },
+        "avg_train_reward": -0.825,
+        "avg_test_reward": -0.9500000000000001,
+        "generalization_gap": 0.15151515151515166
+      },
+      "123": {
+        "seed": 123,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/zelda_hdorl_s123/final_model.zip",
+        "train_reward_from_training": 0.42,
+        "levels": {
+          "level_0": {
+            "mean_reward": -1.0,
+            "std_reward": 0.0,
+            "min_reward": -1.0,
+            "max_reward": -1.0,
+            "success_rate": 0.0,
+            "mean_length": 278.4,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_1": {
+            "mean_reward": -0.4,
+            "std_reward": 1.1135528725660042,
+            "min_reward": -1.0,
+            "max_reward": 3.0,
+            "success_rate": 0.0,
+            "mean_length": 470.25,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_2": {
+            "mean_reward": -0.85,
+            "std_reward": 0.3570714214271425,
+            "min_reward": -1.0,
+            "max_reward": 0.0,
+            "success_rate": 0.0,
+            "mean_length": 864.1,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_3": {
+            "mean_reward": -1.0,
+            "std_reward": 0.0,
+            "min_reward": -1.0,
+            "max_reward": -1.0,
+            "success_rate": 0.0,
+            "mean_length": 111.45,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_4": {
+            "mean_reward": -1.0,
+            "std_reward": 0.0,
+            "min_reward": -1.0,
+            "max_reward": -1.0,
+            "success_rate": 0.0,
+            "mean_length": 617.75,
+            "episodes": 20,
+            "is_train": false
+          }
+        },
+        "avg_train_reward": -0.7,
+        "avg_test_reward": -0.9500000000000001,
+        "generalization_gap": 0.3571428571428573
+      },
+      "42": {
+        "seed": 42,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/zelda_hdorl_s42/final_model.zip",
+        "train_reward_from_training": 0.22,
+        "levels": {
+          "level_0": {
+            "mean_reward": 2.85,
+            "std_reward": 2.725344014982329,
+            "min_reward": -1.0,
+            "max_reward": 6.0,
+            "success_rate": 0.0,
+            "mean_length": 1165.4,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_1": {
+            "mean_reward": -0.3,
+            "std_reward": 1.307669683062202,
+            "min_reward": -1.0,
+            "max_reward": 3.0,
+            "success_rate": 0.0,
+            "mean_length": 310.1,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_2": {
+            "mean_reward": -0.75,
+            "std_reward": 0.6224949798994366,
+            "min_reward": -1.0,
+            "max_reward": 1.0,
+            "success_rate": 0.0,
+            "mean_length": 719.9,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_3": {
+            "mean_reward": -1.0,
+            "std_reward": 0.0,
+            "min_reward": -1.0,
+            "max_reward": -1.0,
+            "success_rate": 0.0,
+            "mean_length": 77.8,
+            "episodes": 20,
+            "is_train": false
+          },
+          "level_4": {
+            "mean_reward": -1.0,
+            "std_reward": 0.0,
+            "min_reward": -1.0,
+            "max_reward": -1.0,
+            "success_rate": 0.0,
+            "mean_length": 143.4,
+            "episodes": 20,
+            "is_train": false
+          }
+        },
+        "avg_train_reward": 1.2750000000000001,
+        "avg_test_reward": -0.9166666666666666,
+        "generalization_gap": 1.718954248366013
+      }
+    },
+    "aggregate": {
+      "n_seeds": 5,
+      "mean_train_reward": 0.775,
+      "std_train_reward": 1.4427621079027548,
+      "mean_test_reward": -0.89,
+      "std_test_reward": 0.12616127245183711,
+      "mean_gen_gap": 1.0027874086697617,
+      "std_gen_gap": 0.700796197121644,
+      "per_level": {
+        "level_0": {
+          "mean_reward": 1.9400000000000002,
+          "std_reward_across_seeds": 2.7666315258812477,
+          "mean_success_rate": 0.0,
+          "mean_length": 1071.0,
+          "n_seeds": 5,
+          "is_train": true
+        },
+        "level_1": {
+          "mean_reward": -0.39,
+          "std_reward_across_seeds": 0.1557241150239744,
+          "mean_success_rate": 0.0,
+          "mean_length": 375.28999999999996,
+          "n_seeds": 5,
+          "is_train": true
+        },
+        "level_2": {
+          "mean_reward": -0.8300000000000001,
+          "std_reward_across_seeds": 0.057008771254956896,
+          "mean_success_rate": 0.0,
+          "mean_length": 708.17,
+          "n_seeds": 5,
+          "is_train": false
+        },
+        "level_3": {
+          "mean_reward": -0.8400000000000001,
+          "std_reward_across_seeds": 0.35777087639996635,
+          "mean_success_rate": 0.0,
+          "mean_length": 124.3,
+          "n_seeds": 5,
+          "is_train": false
+        },
+        "level_4": {
+          "mean_reward": -1.0,
+          "std_reward_across_seeds": 0.0,
+          "mean_success_rate": 0.0,
+          "mean_length": 300.71000000000004,
+          "n_seeds": 5,
+          "is_train": false
+        }
+      }
+    },
+    "best_seed": 456,
+    "best_seed_reward": 2.1750000000000003
+  },
+  {
+    "game": "sokoban",
+    "model": "dorl",
+    "train_levels": [
+      0,
+      1
+    ],
+    "n_seeds_evaluated": 5,
+    "seed_results": {
+      "42": {
+        "seed": 42,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/sokoban_dorl_s42/final_model.zip",
+        "train_reward_from_training": 0.69,
+        "levels": {
+          "level_0": {
+            "mean_reward": 0.0,
+            "std_reward": 0.0,
+            "min_reward": 0.0,
+            "max_reward": 0.0,
+            "success_rate": 0.0,
+            "mean_length": 2000.0,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_1": {
+            "mean_reward": 0.0,
+            "std_reward": 0.0,
+            "min_reward": 0.0,
+            "max_reward": 0.0,
+            "success_rate": 0.0,
+            "mean_length": 2000.0,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_2": {
+            "error": "Error: Unexpected observation shape (16, 17, 21) for Box environment, please use (16, 17, 25) or (n_env, 16, 17, 25) for the observation shape."
+          },
+          "level_3": {
+            "error": "Error: Unexpected observation shape (16, 13, 13) for Box environment, please use (16, 17, 25) or (n_env, 16, 17, 25) for the observation shape."
+          },
+          "level_4": {
+            "error": "Error: Unexpected observation shape (16, 15, 17) for Box environment, please use (16, 17, 25) or (n_env, 16, 17, 25) for the observation shape."
+          }
+        },
+        "avg_train_reward": 0.0,
+        "avg_test_reward": null,
+        "generalization_gap": null
+      },
+      "123": {
+        "seed": 123,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/sokoban_dorl_s123/final_model.zip",
+        "train_reward_from_training": 0.27,
+        "levels": {
+          "level_0": {
+            "mean_reward": 0.0,
+            "std_reward": 0.0,
+            "min_reward": 0.0,
+            "max_reward": 0.0,
+            "success_rate": 0.0,
+            "mean_length": 2000.0,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_1": {
+            "mean_reward": 0.0,
+            "std_reward": 0.0,
+            "min_reward": 0.0,
+            "max_reward": 0.0,
+            "success_rate": 0.0,
+            "mean_length": 2000.0,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_2": {
+            "error": "Error: Unexpected observation shape (16, 17, 21) for Box environment, please use (16, 17, 25) or (n_env, 16, 17, 25) for the observation shape."
+          },
+          "level_3": {
+            "error": "Error: Unexpected observation shape (16, 13, 13) for Box environment, please use (16, 17, 25) or (n_env, 16, 17, 25) for the observation shape."
+          },
+          "level_4": {
+            "error": "Error: Unexpected observation shape (16, 15, 17) for Box environment, please use (16, 17, 25) or (n_env, 16, 17, 25) for the observation shape."
+          }
+        },
+        "avg_train_reward": 0.0,
+        "avg_test_reward": null,
+        "generalization_gap": null
+      },
+      "1000": {
+        "seed": 1000,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/sokoban_dorl_s1000/final_model.zip",
+        "train_reward_from_training": 0.23,
+        "levels": {
+          "level_0": {
+            "mean_reward": 0.0,
+            "std_reward": 0.0,
+            "min_reward": 0.0,
+            "max_reward": 0.0,
+            "success_rate": 0.0,
+            "mean_length": 2000.0,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_1": {
+            "mean_reward": 0.0,
+            "std_reward": 0.0,
+            "min_reward": 0.0,
+            "max_reward": 0.0,
+            "success_rate": 0.0,
+            "mean_length": 2000.0,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_2": {
+            "error": "Error: Unexpected observation shape (16, 17, 21) for Box environment, please use (16, 17, 25) or (n_env, 16, 17, 25) for the observation shape."
+          },
+          "level_3": {
+            "error": "Error: Unexpected observation shape (16, 13, 13) for Box environment, please use (16, 17, 25) or (n_env, 16, 17, 25) for the observation shape."
+          },
+          "level_4": {
+            "error": "Error: Unexpected observation shape (16, 15, 17) for Box environment, please use (16, 17, 25) or (n_env, 16, 17, 25) for the observation shape."
+          }
+        },
+        "avg_train_reward": 0.0,
+        "avg_test_reward": null,
+        "generalization_gap": null
+      },
+      "789": {
+        "seed": 789,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/sokoban_dorl_s789/final_model.zip",
+        "train_reward_from_training": 0.1,
+        "levels": {
+          "level_0": {
+            "mean_reward": 0.0,
+            "std_reward": 0.0,
+            "min_reward": 0.0,
+            "max_reward": 0.0,
+            "success_rate": 0.0,
+            "mean_length": 2000.0,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_1": {
+            "mean_reward": 0.0,
+            "std_reward": 0.0,
+            "min_reward": 0.0,
+            "max_reward": 0.0,
+            "success_rate": 0.0,
+            "mean_length": 2000.0,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_2": {
+            "error": "Error: Unexpected observation shape (16, 17, 21) for Box environment, please use (16, 17, 25) or (n_env, 16, 17, 25) for the observation shape."
+          },
+          "level_3": {
+            "error": "Error: Unexpected observation shape (16, 13, 13) for Box environment, please use (16, 17, 25) or (n_env, 16, 17, 25) for the observation shape."
+          },
+          "level_4": {
+            "error": "Error: Unexpected observation shape (16, 15, 17) for Box environment, please use (16, 17, 25) or (n_env, 16, 17, 25) for the observation shape."
+          }
+        },
+        "avg_train_reward": 0.0,
+        "avg_test_reward": null,
+        "generalization_gap": null
+      },
+      "456": {
+        "seed": 456,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/sokoban_dorl_s456/final_model.zip",
+        "train_reward_from_training": 0.04,
+        "levels": {
+          "level_0": {
+            "mean_reward": 0.0,
+            "std_reward": 0.0,
+            "min_reward": 0.0,
+            "max_reward": 0.0,
+            "success_rate": 0.0,
+            "mean_length": 2000.0,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_1": {
+            "mean_reward": 0.0,
+            "std_reward": 0.0,
+            "min_reward": 0.0,
+            "max_reward": 0.0,
+            "success_rate": 0.0,
+            "mean_length": 2000.0,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_2": {
+            "error": "Error: Unexpected observation shape (16, 17, 21) for Box environment, please use (16, 17, 25) or (n_env, 16, 17, 25) for the observation shape."
+          },
+          "level_3": {
+            "error": "Error: Unexpected observation shape (16, 13, 13) for Box environment, please use (16, 17, 25) or (n_env, 16, 17, 25) for the observation shape."
+          },
+          "level_4": {
+            "error": "Error: Unexpected observation shape (16, 15, 17) for Box environment, please use (16, 17, 25) or (n_env, 16, 17, 25) for the observation shape."
+          }
+        },
+        "avg_train_reward": 0.0,
+        "avg_test_reward": null,
+        "generalization_gap": null
+      }
+    },
+    "aggregate": {
+      "n_seeds": 5,
+      "mean_train_reward": 0.0,
+      "std_train_reward": 0.0,
+      "mean_test_reward": null,
+      "std_test_reward": 0.0,
+      "mean_gen_gap": null,
+      "std_gen_gap": 0.0,
+      "per_level": {
+        "level_0": {
+          "mean_reward": 0.0,
+          "std_reward_across_seeds": 0.0,
+          "mean_success_rate": 0.0,
+          "mean_length": 2000.0,
+          "n_seeds": 5,
+          "is_train": true
+        },
+        "level_1": {
+          "mean_reward": 0.0,
+          "std_reward_across_seeds": 0.0,
+          "mean_success_rate": 0.0,
+          "mean_length": 2000.0,
+          "n_seeds": 5,
+          "is_train": true
+        },
+        "level_2": {
+          "mean_reward": null,
+          "std_reward_across_seeds": 0.0,
+          "mean_success_rate": null,
+          "mean_length": null,
+          "n_seeds": 0,
+          "is_train": false
+        },
+        "level_3": {
+          "mean_reward": null,
+          "std_reward_across_seeds": 0.0,
+          "mean_success_rate": null,
+          "mean_length": null,
+          "n_seeds": 0,
+          "is_train": false
+        },
+        "level_4": {
+          "mean_reward": null,
+          "std_reward_across_seeds": 0.0,
+          "mean_success_rate": null,
+          "mean_length": null,
+          "n_seeds": 0,
+          "is_train": false
+        }
+      }
+    },
+    "best_seed": 42,
+    "best_seed_reward": 0.0
+  },
+  {
+    "game": "sokoban",
+    "model": "hdorl",
+    "train_levels": [
+      0,
+      1
+    ],
+    "n_seeds_evaluated": 5,
+    "seed_results": {
+      "42": {
+        "seed": 42,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/sokoban_hdorl_s42/final_model.zip",
+        "train_reward_from_training": 0.64,
+        "levels": {
+          "level_0": {
+            "mean_reward": 0.0,
+            "std_reward": 0.0,
+            "min_reward": 0.0,
+            "max_reward": 0.0,
+            "success_rate": 0.0,
+            "mean_length": 2000.0,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_1": {
+            "mean_reward": 0.0,
+            "std_reward": 0.0,
+            "min_reward": 0.0,
+            "max_reward": 0.0,
+            "success_rate": 0.0,
+            "mean_length": 2000.0,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_2": {
+            "error": "Error: Unexpected observation shape (16, 17, 21) for Box environment, please use (16, 17, 25) or (n_env, 16, 17, 25) for the observation shape."
+          },
+          "level_3": {
+            "error": "Error: Unexpected observation shape (16, 13, 13) for Box environment, please use (16, 17, 25) or (n_env, 16, 17, 25) for the observation shape."
+          },
+          "level_4": {
+            "error": "Error: Unexpected observation shape (16, 15, 17) for Box environment, please use (16, 17, 25) or (n_env, 16, 17, 25) for the observation shape."
+          }
+        },
+        "avg_train_reward": 0.0,
+        "avg_test_reward": null,
+        "generalization_gap": null
+      },
+      "123": {
+        "seed": 123,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/sokoban_hdorl_s123/final_model.zip",
+        "train_reward_from_training": 0.41,
+        "levels": {
+          "level_0": {
+            "mean_reward": 0.0,
+            "std_reward": 0.0,
+            "min_reward": 0.0,
+            "max_reward": 0.0,
+            "success_rate": 0.0,
+            "mean_length": 2000.0,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_1": {
+            "mean_reward": 0.0,
+            "std_reward": 0.0,
+            "min_reward": 0.0,
+            "max_reward": 0.0,
+            "success_rate": 0.0,
+            "mean_length": 2000.0,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_2": {
+            "error": "Error: Unexpected observation shape (16, 17, 21) for Box environment, please use (16, 17, 25) or (n_env, 16, 17, 25) for the observation shape."
+          },
+          "level_3": {
+            "error": "Error: Unexpected observation shape (16, 13, 13) for Box environment, please use (16, 17, 25) or (n_env, 16, 17, 25) for the observation shape."
+          },
+          "level_4": {
+            "error": "Error: Unexpected observation shape (16, 15, 17) for Box environment, please use (16, 17, 25) or (n_env, 16, 17, 25) for the observation shape."
+          }
+        },
+        "avg_train_reward": 0.0,
+        "avg_test_reward": null,
+        "generalization_gap": null
+      },
+      "456": {
+        "seed": 456,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/sokoban_hdorl_s456/final_model.zip",
+        "train_reward_from_training": 0.34,
+        "levels": {
+          "level_0": {
+            "mean_reward": 0.0,
+            "std_reward": 0.0,
+            "min_reward": 0.0,
+            "max_reward": 0.0,
+            "success_rate": 0.0,
+            "mean_length": 2000.0,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_1": {
+            "mean_reward": 0.0,
+            "std_reward": 0.0,
+            "min_reward": 0.0,
+            "max_reward": 0.0,
+            "success_rate": 0.0,
+            "mean_length": 2000.0,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_2": {
+            "error": "Error: Unexpected observation shape (16, 17, 21) for Box environment, please use (16, 17, 25) or (n_env, 16, 17, 25) for the observation shape."
+          },
+          "level_3": {
+            "error": "Error: Unexpected observation shape (16, 13, 13) for Box environment, please use (16, 17, 25) or (n_env, 16, 17, 25) for the observation shape."
+          },
+          "level_4": {
+            "error": "Error: Unexpected observation shape (16, 15, 17) for Box environment, please use (16, 17, 25) or (n_env, 16, 17, 25) for the observation shape."
+          }
+        },
+        "avg_train_reward": 0.0,
+        "avg_test_reward": null,
+        "generalization_gap": null
+      },
+      "1000": {
+        "seed": 1000,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/sokoban_hdorl_s1000/final_model.zip",
+        "train_reward_from_training": 0.33,
+        "levels": {
+          "level_0": {
+            "mean_reward": 0.0,
+            "std_reward": 0.0,
+            "min_reward": 0.0,
+            "max_reward": 0.0,
+            "success_rate": 0.0,
+            "mean_length": 2000.0,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_1": {
+            "mean_reward": 0.0,
+            "std_reward": 0.0,
+            "min_reward": 0.0,
+            "max_reward": 0.0,
+            "success_rate": 0.0,
+            "mean_length": 2000.0,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_2": {
+            "error": "Error: Unexpected observation shape (16, 17, 21) for Box environment, please use (16, 17, 25) or (n_env, 16, 17, 25) for the observation shape."
+          },
+          "level_3": {
+            "error": "Error: Unexpected observation shape (16, 13, 13) for Box environment, please use (16, 17, 25) or (n_env, 16, 17, 25) for the observation shape."
+          },
+          "level_4": {
+            "error": "Error: Unexpected observation shape (16, 15, 17) for Box environment, please use (16, 17, 25) or (n_env, 16, 17, 25) for the observation shape."
+          }
+        },
+        "avg_train_reward": 0.0,
+        "avg_test_reward": null,
+        "generalization_gap": null
+      },
+      "789": {
+        "seed": 789,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/sokoban_hdorl_s789/final_model.zip",
+        "train_reward_from_training": 0.04,
+        "levels": {
+          "level_0": {
+            "mean_reward": 0.0,
+            "std_reward": 0.0,
+            "min_reward": 0.0,
+            "max_reward": 0.0,
+            "success_rate": 0.0,
+            "mean_length": 2000.0,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_1": {
+            "mean_reward": 0.0,
+            "std_reward": 0.0,
+            "min_reward": 0.0,
+            "max_reward": 0.0,
+            "success_rate": 0.0,
+            "mean_length": 2000.0,
+            "episodes": 20,
+            "is_train": true
+          },
+          "level_2": {
+            "error": "Error: Unexpected observation shape (16, 17, 21) for Box environment, please use (16, 17, 25) or (n_env, 16, 17, 25) for the observation shape."
+          },
+          "level_3": {
+            "error": "Error: Unexpected observation shape (16, 13, 13) for Box environment, please use (16, 17, 25) or (n_env, 16, 17, 25) for the observation shape."
+          },
+          "level_4": {
+            "error": "Error: Unexpected observation shape (16, 15, 17) for Box environment, please use (16, 17, 25) or (n_env, 16, 17, 25) for the observation shape."
+          }
+        },
+        "avg_train_reward": 0.0,
+        "avg_test_reward": null,
+        "generalization_gap": null
+      }
+    },
+    "aggregate": {
+      "n_seeds": 5,
+      "mean_train_reward": 0.0,
+      "std_train_reward": 0.0,
+      "mean_test_reward": null,
+      "std_test_reward": 0.0,
+      "mean_gen_gap": null,
+      "std_gen_gap": 0.0,
+      "per_level": {
+        "level_0": {
+          "mean_reward": 0.0,
+          "std_reward_across_seeds": 0.0,
+          "mean_success_rate": 0.0,
+          "mean_length": 2000.0,
+          "n_seeds": 5,
+          "is_train": true
+        },
+        "level_1": {
+          "mean_reward": 0.0,
+          "std_reward_across_seeds": 0.0,
+          "mean_success_rate": 0.0,
+          "mean_length": 2000.0,
+          "n_seeds": 5,
+          "is_train": true
+        },
+        "level_2": {
+          "mean_reward": null,
+          "std_reward_across_seeds": 0.0,
+          "mean_success_rate": null,
+          "mean_length": null,
+          "n_seeds": 0,
+          "is_train": false
+        },
+        "level_3": {
+          "mean_reward": null,
+          "std_reward_across_seeds": 0.0,
+          "mean_success_rate": null,
+          "mean_length": null,
+          "n_seeds": 0,
+          "is_train": false
+        },
+        "level_4": {
+          "mean_reward": null,
+          "std_reward_across_seeds": 0.0,
+          "mean_success_rate": null,
+          "mean_length": null,
+          "n_seeds": 0,
+          "is_train": false
+        }
+      }
+    },
+    "best_seed": 42,
+    "best_seed_reward": 0.0
+  }
+]

@@ -1,0 +1,1364 @@
+[
+  {
+    "game": "obstacles",
+    "model": "dorl",
+    "train_env": "MiniGrid-Dynamic-Obstacles-6x6-v0",
+    "test_env_description": "8\u00d78 grid (larger, more obstacles)",
+    "n_seeds": 10,
+    "seed_results": {
+      "42": {
+        "seed": 42,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/obstacles_dorl_s42/final_model.zip",
+        "train": {
+          "mean_reward": 1.4300000000000008,
+          "std_reward": 2.220446049250313e-16,
+          "min_reward": 1.430000000000001,
+          "max_reward": 1.430000000000001,
+          "mean_length": 144.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 2.5499999999999896,
+          "std_reward": 0.0,
+          "min_reward": 2.5499999999999896,
+          "max_reward": 2.5499999999999896,
+          "mean_length": 256.0,
+          "episodes": 20
+        },
+        "generalization_gap": -0.7832167832167749
+      },
+      "123": {
+        "seed": 123,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/obstacles_dorl_s123/final_model.zip",
+        "train": {
+          "mean_reward": 1.4300000000000008,
+          "std_reward": 2.220446049250313e-16,
+          "min_reward": 1.430000000000001,
+          "max_reward": 1.430000000000001,
+          "mean_length": 144.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 2.5499999999999896,
+          "std_reward": 0.0,
+          "min_reward": 2.5499999999999896,
+          "max_reward": 2.5499999999999896,
+          "mean_length": 256.0,
+          "episodes": 20
+        },
+        "generalization_gap": -0.7832167832167749
+      },
+      "456": {
+        "seed": 456,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/obstacles_dorl_s456/final_model.zip",
+        "train": {
+          "mean_reward": 1.4300000000000008,
+          "std_reward": 2.220446049250313e-16,
+          "min_reward": 1.430000000000001,
+          "max_reward": 1.430000000000001,
+          "mean_length": 144.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 2.5499999999999896,
+          "std_reward": 0.0,
+          "min_reward": 2.5499999999999896,
+          "max_reward": 2.5499999999999896,
+          "mean_length": 256.0,
+          "episodes": 20
+        },
+        "generalization_gap": -0.7832167832167749
+      },
+      "789": {
+        "seed": 789,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/obstacles_dorl_s789/final_model.zip",
+        "train": {
+          "mean_reward": 1.3195000000000008,
+          "std_reward": 0.48165833326124463,
+          "min_reward": -0.7799999999999999,
+          "max_reward": 1.430000000000001,
+          "mean_length": 137.95,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 2.5499999999999896,
+          "std_reward": 0.0,
+          "min_reward": 2.5499999999999896,
+          "max_reward": 2.5499999999999896,
+          "mean_length": 256.0,
+          "episodes": 20
+        },
+        "generalization_gap": -0.9325502084122683
+      },
+      "1000": {
+        "seed": 1000,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/obstacles_dorl_s1000/final_model.zip",
+        "train": {
+          "mean_reward": 1.4300000000000008,
+          "std_reward": 2.220446049250313e-16,
+          "min_reward": 1.430000000000001,
+          "max_reward": 1.430000000000001,
+          "mean_length": 144.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 2.5499999999999896,
+          "std_reward": 0.0,
+          "min_reward": 2.5499999999999896,
+          "max_reward": 2.5499999999999896,
+          "mean_length": 256.0,
+          "episodes": 20
+        },
+        "generalization_gap": -0.7832167832167749
+      },
+      "2024": {
+        "seed": 2024,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/obstacles_dorl_s2024/final_model.zip",
+        "train": {
+          "mean_reward": 1.4300000000000008,
+          "std_reward": 2.220446049250313e-16,
+          "min_reward": 1.430000000000001,
+          "max_reward": 1.430000000000001,
+          "mean_length": 144.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 2.5499999999999896,
+          "std_reward": 0.0,
+          "min_reward": 2.5499999999999896,
+          "max_reward": 2.5499999999999896,
+          "mean_length": 256.0,
+          "episodes": 20
+        },
+        "generalization_gap": -0.7832167832167749
+      },
+      "2025": {
+        "seed": 2025,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/obstacles_dorl_s2025/final_model.zip",
+        "train": {
+          "mean_reward": 1.4300000000000008,
+          "std_reward": 2.220446049250313e-16,
+          "min_reward": 1.430000000000001,
+          "max_reward": 1.430000000000001,
+          "mean_length": 144.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 2.5499999999999896,
+          "std_reward": 0.0,
+          "min_reward": 2.5499999999999896,
+          "max_reward": 2.5499999999999896,
+          "mean_length": 256.0,
+          "episodes": 20
+        },
+        "generalization_gap": -0.7832167832167749
+      },
+      "2026": {
+        "seed": 2026,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/obstacles_dorl_s2026/final_model.zip",
+        "train": {
+          "mean_reward": 1.4300000000000008,
+          "std_reward": 2.220446049250313e-16,
+          "min_reward": 1.430000000000001,
+          "max_reward": 1.430000000000001,
+          "mean_length": 144.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 2.5499999999999896,
+          "std_reward": 0.0,
+          "min_reward": 2.5499999999999896,
+          "max_reward": 2.5499999999999896,
+          "mean_length": 256.0,
+          "episodes": 20
+        },
+        "generalization_gap": -0.7832167832167749
+      },
+      "3141": {
+        "seed": 3141,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/obstacles_dorl_s3141/final_model.zip",
+        "train": {
+          "mean_reward": 1.356500000000001,
+          "std_reward": 0.3203790723502396,
+          "min_reward": -0.03999999999999937,
+          "max_reward": 1.430000000000001,
+          "mean_length": 141.65,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 2.55337890624999,
+          "std_reward": 0.014728310883448233,
+          "min_reward": 2.5499999999999896,
+          "max_reward": 2.6175781249999908,
+          "mean_length": 255.75,
+          "episodes": 20
+        },
+        "generalization_gap": -0.8823287182086166
+      },
+      "9999": {
+        "seed": 9999,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/obstacles_dorl_s9999/final_model.zip",
+        "train": {
+          "mean_reward": 1.4300000000000008,
+          "std_reward": 2.220446049250313e-16,
+          "min_reward": 1.430000000000001,
+          "max_reward": 1.430000000000001,
+          "mean_length": 144.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 2.3069999999999906,
+          "std_reward": 0.7946326195167146,
+          "min_reward": -0.88,
+          "max_reward": 2.5499999999999896,
+          "mean_length": 241.7,
+          "episodes": 20
+        },
+        "generalization_gap": -0.6132867132867058
+      }
+    },
+    "aggregate": {
+      "mean_train_reward": 1.4116000000000009,
+      "std_train_reward": 0.03975885645572149,
+      "mean_test_reward": 2.52603789062499,
+      "std_test_reward": 0.07696939518077678,
+      "mean_gen_gap": -0.7910683122425015,
+      "std_gen_gap": 0.08191012088086753
+    }
+  },
+  {
+    "game": "obstacles",
+    "model": "hdorl",
+    "train_env": "MiniGrid-Dynamic-Obstacles-6x6-v0",
+    "test_env_description": "8\u00d78 grid (larger, more obstacles)",
+    "n_seeds": 10,
+    "seed_results": {
+      "42": {
+        "seed": 42,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/obstacles_hdorl_s42/final_model.zip",
+        "train": {
+          "mean_reward": 1.4300000000000008,
+          "std_reward": 2.220446049250313e-16,
+          "min_reward": 1.430000000000001,
+          "max_reward": 1.430000000000001,
+          "mean_length": 144.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 2.5499999999999896,
+          "std_reward": 0.0,
+          "min_reward": 2.5499999999999896,
+          "max_reward": 2.5499999999999896,
+          "mean_length": 256.0,
+          "episodes": 20
+        },
+        "generalization_gap": -0.7832167832167749
+      },
+      "123": {
+        "seed": 123,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/obstacles_hdorl_s123/final_model.zip",
+        "train": {
+          "mean_reward": 1.4300000000000008,
+          "std_reward": 2.220446049250313e-16,
+          "min_reward": 1.430000000000001,
+          "max_reward": 1.430000000000001,
+          "mean_length": 144.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 2.5499999999999896,
+          "std_reward": 0.0,
+          "min_reward": 2.5499999999999896,
+          "max_reward": 2.5499999999999896,
+          "mean_length": 256.0,
+          "episodes": 20
+        },
+        "generalization_gap": -0.7832167832167749
+      },
+      "456": {
+        "seed": 456,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/obstacles_hdorl_s456/final_model.zip",
+        "train": {
+          "mean_reward": 1.4300000000000008,
+          "std_reward": 2.220446049250313e-16,
+          "min_reward": 1.430000000000001,
+          "max_reward": 1.430000000000001,
+          "mean_length": 144.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 2.5499999999999896,
+          "std_reward": 0.0,
+          "min_reward": 2.5499999999999896,
+          "max_reward": 2.5499999999999896,
+          "mean_length": 256.0,
+          "episodes": 20
+        },
+        "generalization_gap": -0.7832167832167749
+      },
+      "789": {
+        "seed": 789,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/obstacles_hdorl_s789/final_model.zip",
+        "train": {
+          "mean_reward": 1.4300000000000008,
+          "std_reward": 2.220446049250313e-16,
+          "min_reward": 1.430000000000001,
+          "max_reward": 1.430000000000001,
+          "mean_length": 144.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 2.5499999999999896,
+          "std_reward": 0.0,
+          "min_reward": 2.5499999999999896,
+          "max_reward": 2.5499999999999896,
+          "mean_length": 256.0,
+          "episodes": 20
+        },
+        "generalization_gap": -0.7832167832167749
+      },
+      "1000": {
+        "seed": 1000,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/obstacles_hdorl_s1000/final_model.zip",
+        "train": {
+          "mean_reward": 1.4300000000000008,
+          "std_reward": 2.220446049250313e-16,
+          "min_reward": 1.430000000000001,
+          "max_reward": 1.430000000000001,
+          "mean_length": 144.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 2.5499999999999896,
+          "std_reward": 0.0,
+          "min_reward": 2.5499999999999896,
+          "max_reward": 2.5499999999999896,
+          "mean_length": 256.0,
+          "episodes": 20
+        },
+        "generalization_gap": -0.7832167832167749
+      },
+      "2024": {
+        "seed": 2024,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/obstacles_hdorl_s2024/final_model.zip",
+        "train": {
+          "mean_reward": 1.4300000000000008,
+          "std_reward": 2.220446049250313e-16,
+          "min_reward": 1.430000000000001,
+          "max_reward": 1.430000000000001,
+          "mean_length": 144.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 2.5499999999999896,
+          "std_reward": 0.0,
+          "min_reward": 2.5499999999999896,
+          "max_reward": 2.5499999999999896,
+          "mean_length": 256.0,
+          "episodes": 20
+        },
+        "generalization_gap": -0.7832167832167749
+      },
+      "2025": {
+        "seed": 2025,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/obstacles_hdorl_s2025/final_model.zip",
+        "train": {
+          "mean_reward": 1.4300000000000008,
+          "std_reward": 2.220446049250313e-16,
+          "min_reward": 1.430000000000001,
+          "max_reward": 1.430000000000001,
+          "mean_length": 144.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 2.5499999999999896,
+          "std_reward": 0.0,
+          "min_reward": 2.5499999999999896,
+          "max_reward": 2.5499999999999896,
+          "mean_length": 256.0,
+          "episodes": 20
+        },
+        "generalization_gap": -0.7832167832167749
+      },
+      "2026": {
+        "seed": 2026,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/obstacles_hdorl_s2026/final_model.zip",
+        "train": {
+          "mean_reward": 1.4300000000000008,
+          "std_reward": 2.220446049250313e-16,
+          "min_reward": 1.430000000000001,
+          "max_reward": 1.430000000000001,
+          "mean_length": 144.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 2.5499999999999896,
+          "std_reward": 0.0,
+          "min_reward": 2.5499999999999896,
+          "max_reward": 2.5499999999999896,
+          "mean_length": 256.0,
+          "episodes": 20
+        },
+        "generalization_gap": -0.7832167832167749
+      },
+      "3141": {
+        "seed": 3141,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/obstacles_hdorl_s3141/final_model.zip",
+        "train": {
+          "mean_reward": 1.4300000000000008,
+          "std_reward": 2.220446049250313e-16,
+          "min_reward": 1.430000000000001,
+          "max_reward": 1.430000000000001,
+          "mean_length": 144.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 2.5499999999999896,
+          "std_reward": 0.0,
+          "min_reward": 2.5499999999999896,
+          "max_reward": 2.5499999999999896,
+          "mean_length": 256.0,
+          "episodes": 20
+        },
+        "generalization_gap": -0.7832167832167749
+      },
+      "9999": {
+        "seed": 9999,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/obstacles_hdorl_s9999/final_model.zip",
+        "train": {
+          "mean_reward": 1.4205625000000008,
+          "std_reward": 0.04113710877966525,
+          "min_reward": 1.2412500000000004,
+          "max_reward": 1.430000000000001,
+          "mean_length": 140.15,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 2.5499999999999896,
+          "std_reward": 0.0,
+          "min_reward": 2.5499999999999896,
+          "max_reward": 2.5499999999999896,
+          "mean_length": 256.0,
+          "episodes": 20
+        },
+        "generalization_gap": -0.7950635751682789
+      }
+    },
+    "aggregate": {
+      "mean_train_reward": 1.4290562500000008,
+      "std_train_reward": 0.002984399541783904,
+      "mean_test_reward": 2.5499999999999896,
+      "std_test_reward": 0.0,
+      "mean_gen_gap": -0.7844014624119253,
+      "std_gen_gap": 0.003746284553290351
+    }
+  },
+  {
+    "game": "doorkey",
+    "model": "dorl",
+    "train_env": "MiniGrid-DoorKey-16x16-v0",
+    "test_env_description": "32\u00d732 grid (4\u00d7 search space)",
+    "n_seeds": 10,
+    "seed_results": {
+      "42": {
+        "seed": 42,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_dorl_s42/final_model.zip",
+        "train": {
+          "mean_reward": 0.05,
+          "std_reward": 0.15000000000000002,
+          "min_reward": 0.0,
+          "max_reward": 0.5,
+          "mean_length": 2560.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.025,
+          "std_reward": 0.10897247358851682,
+          "min_reward": 0.0,
+          "max_reward": 0.5,
+          "mean_length": 10240.0,
+          "episodes": 20
+        },
+        "generalization_gap": 0.5
+      },
+      "123": {
+        "seed": 123,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_dorl_s123/final_model.zip",
+        "train": {
+          "mean_reward": 0.05,
+          "std_reward": 0.15000000000000002,
+          "min_reward": 0.0,
+          "max_reward": 0.5,
+          "mean_length": 2560.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 10240.0,
+          "episodes": 20
+        },
+        "generalization_gap": 1.0
+      },
+      "456": {
+        "seed": 456,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_dorl_s456/final_model.zip",
+        "train": {
+          "mean_reward": 0.05,
+          "std_reward": 0.15000000000000002,
+          "min_reward": 0.0,
+          "max_reward": 0.5,
+          "mean_length": 2560.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 10240.0,
+          "episodes": 20
+        },
+        "generalization_gap": 1.0
+      },
+      "789": {
+        "seed": 789,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_dorl_s789/final_model.zip",
+        "train": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 2560.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 10240.0,
+          "episodes": 20
+        },
+        "generalization_gap": null
+      },
+      "1000": {
+        "seed": 1000,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_dorl_s1000/final_model.zip",
+        "train": {
+          "mean_reward": 0.025,
+          "std_reward": 0.10897247358851683,
+          "min_reward": 0.0,
+          "max_reward": 0.5,
+          "mean_length": 2560.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 10240.0,
+          "episodes": 20
+        },
+        "generalization_gap": 1.0
+      },
+      "2024": {
+        "seed": 2024,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_dorl_s2024/final_model.zip",
+        "train": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 2560.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 10240.0,
+          "episodes": 20
+        },
+        "generalization_gap": null
+      },
+      "2025": {
+        "seed": 2025,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_dorl_s2025/final_model.zip",
+        "train": {
+          "mean_reward": 0.025,
+          "std_reward": 0.10897247358851682,
+          "min_reward": 0.0,
+          "max_reward": 0.5,
+          "mean_length": 2560.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.025,
+          "std_reward": 0.10897247358851682,
+          "min_reward": 0.0,
+          "max_reward": 0.5,
+          "mean_length": 10240.0,
+          "episodes": 20
+        },
+        "generalization_gap": 0.0
+      },
+      "2026": {
+        "seed": 2026,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_dorl_s2026/final_model.zip",
+        "train": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 2560.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 10240.0,
+          "episodes": 20
+        },
+        "generalization_gap": null
+      },
+      "3141": {
+        "seed": 3141,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_dorl_s3141/final_model.zip",
+        "train": {
+          "mean_reward": 0.025,
+          "std_reward": 0.10897247358851682,
+          "min_reward": 0.0,
+          "max_reward": 0.5,
+          "mean_length": 2560.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 10240.0,
+          "episodes": 20
+        },
+        "generalization_gap": 1.0
+      },
+      "9999": {
+        "seed": 9999,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_dorl_s9999/final_model.zip",
+        "train": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 2560.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 10240.0,
+          "episodes": 20
+        },
+        "generalization_gap": null
+      }
+    },
+    "aggregate": {
+      "mean_train_reward": 0.0225,
+      "std_train_reward": 0.02188987589427283,
+      "mean_test_reward": 0.005,
+      "std_test_reward": 0.010540925533894598,
+      "mean_gen_gap": 0.75,
+      "std_gen_gap": 0.4183300132670378
+    }
+  },
+  {
+    "game": "doorkey",
+    "model": "hdorl",
+    "train_env": "MiniGrid-DoorKey-16x16-v0",
+    "test_env_description": "32\u00d732 grid (4\u00d7 search space)",
+    "n_seeds": 10,
+    "seed_results": {
+      "42": {
+        "seed": 42,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_hdorl_s42/final_model.zip",
+        "train": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 2560.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 10240.0,
+          "episodes": 20
+        },
+        "generalization_gap": null
+      },
+      "123": {
+        "seed": 123,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_hdorl_s123/final_model.zip",
+        "train": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 2560.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 10240.0,
+          "episodes": 20
+        },
+        "generalization_gap": null
+      },
+      "456": {
+        "seed": 456,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_hdorl_s456/final_model.zip",
+        "train": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 2560.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 10240.0,
+          "episodes": 20
+        },
+        "generalization_gap": null
+      },
+      "789": {
+        "seed": 789,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_hdorl_s789/final_model.zip",
+        "train": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 2560.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.025,
+          "std_reward": 0.10897247358851683,
+          "min_reward": 0.0,
+          "max_reward": 0.5,
+          "mean_length": 10240.0,
+          "episodes": 20
+        },
+        "generalization_gap": null
+      },
+      "1000": {
+        "seed": 1000,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_hdorl_s1000/final_model.zip",
+        "train": {
+          "mean_reward": 0.025,
+          "std_reward": 0.10897247358851682,
+          "min_reward": 0.0,
+          "max_reward": 0.5,
+          "mean_length": 2560.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 10240.0,
+          "episodes": 20
+        },
+        "generalization_gap": 1.0
+      },
+      "2024": {
+        "seed": 2024,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_hdorl_s2024/final_model.zip",
+        "train": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 2560.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 10240.0,
+          "episodes": 20
+        },
+        "generalization_gap": null
+      },
+      "2025": {
+        "seed": 2025,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_hdorl_s2025/final_model.zip",
+        "train": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 2560.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 10240.0,
+          "episodes": 20
+        },
+        "generalization_gap": null
+      },
+      "2026": {
+        "seed": 2026,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_hdorl_s2026/final_model.zip",
+        "train": {
+          "mean_reward": 0.025,
+          "std_reward": 0.10897247358851682,
+          "min_reward": 0.0,
+          "max_reward": 0.5,
+          "mean_length": 2560.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 10240.0,
+          "episodes": 20
+        },
+        "generalization_gap": 1.0
+      },
+      "3141": {
+        "seed": 3141,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_hdorl_s3141/final_model.zip",
+        "train": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 2560.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.025,
+          "std_reward": 0.10897247358851683,
+          "min_reward": 0.0,
+          "max_reward": 0.5,
+          "mean_length": 10240.0,
+          "episodes": 20
+        },
+        "generalization_gap": null
+      },
+      "9999": {
+        "seed": 9999,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/doorkey_hdorl_s9999/final_model.zip",
+        "train": {
+          "mean_reward": 0.075,
+          "std_reward": 0.17853571071357124,
+          "min_reward": 0.0,
+          "max_reward": 0.5,
+          "mean_length": 2560.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 10240.0,
+          "episodes": 20
+        },
+        "generalization_gap": 1.0
+      }
+    },
+    "aggregate": {
+      "mean_train_reward": 0.0125,
+      "std_train_reward": 0.02429563289518875,
+      "mean_test_reward": 0.005,
+      "std_test_reward": 0.0105409255338946,
+      "mean_gen_gap": 1.0,
+      "std_gen_gap": 0.0
+    }
+  },
+  {
+    "game": "multiroom",
+    "model": "dorl",
+    "train_env": "MiniGrid-MultiRoom-N6-v0",
+    "test_env_description": "N10 (10 rooms instead of 6)",
+    "n_seeds": 10,
+    "seed_results": {
+      "42": {
+        "seed": 42,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/multiroom_dorl_s42/final_model.zip",
+        "train": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 120.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 200.0,
+          "episodes": 20
+        },
+        "generalization_gap": null
+      },
+      "123": {
+        "seed": 123,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/multiroom_dorl_s123/final_model.zip",
+        "train": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 120.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 200.0,
+          "episodes": 20
+        },
+        "generalization_gap": null
+      },
+      "456": {
+        "seed": 456,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/multiroom_dorl_s456/final_model.zip",
+        "train": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 120.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 200.0,
+          "episodes": 20
+        },
+        "generalization_gap": null
+      },
+      "789": {
+        "seed": 789,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/multiroom_dorl_s789/final_model.zip",
+        "train": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 120.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 200.0,
+          "episodes": 20
+        },
+        "generalization_gap": null
+      },
+      "1000": {
+        "seed": 1000,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/multiroom_dorl_s1000/final_model.zip",
+        "train": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 120.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 200.0,
+          "episodes": 20
+        },
+        "generalization_gap": null
+      },
+      "2024": {
+        "seed": 2024,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/multiroom_dorl_s2024/final_model.zip",
+        "train": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 120.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 200.0,
+          "episodes": 20
+        },
+        "generalization_gap": null
+      },
+      "2025": {
+        "seed": 2025,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/multiroom_dorl_s2025/final_model.zip",
+        "train": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 120.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 200.0,
+          "episodes": 20
+        },
+        "generalization_gap": null
+      },
+      "2026": {
+        "seed": 2026,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/multiroom_dorl_s2026/final_model.zip",
+        "train": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 120.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 200.0,
+          "episodes": 20
+        },
+        "generalization_gap": null
+      },
+      "3141": {
+        "seed": 3141,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/multiroom_dorl_s3141/final_model.zip",
+        "train": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 120.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 200.0,
+          "episodes": 20
+        },
+        "generalization_gap": null
+      },
+      "9999": {
+        "seed": 9999,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/multiroom_dorl_s9999/final_model.zip",
+        "train": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 120.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 200.0,
+          "episodes": 20
+        },
+        "generalization_gap": null
+      }
+    },
+    "aggregate": {
+      "mean_train_reward": 0.0,
+      "std_train_reward": 0.0,
+      "mean_test_reward": 0.0,
+      "std_test_reward": 0.0,
+      "mean_gen_gap": null,
+      "std_gen_gap": 0.0
+    }
+  },
+  {
+    "game": "multiroom",
+    "model": "hdorl",
+    "train_env": "MiniGrid-MultiRoom-N6-v0",
+    "test_env_description": "N10 (10 rooms instead of 6)",
+    "n_seeds": 10,
+    "seed_results": {
+      "42": {
+        "seed": 42,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/multiroom_hdorl_s42/final_model.zip",
+        "train": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 120.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 200.0,
+          "episodes": 20
+        },
+        "generalization_gap": null
+      },
+      "123": {
+        "seed": 123,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/multiroom_hdorl_s123/final_model.zip",
+        "train": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 120.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 200.0,
+          "episodes": 20
+        },
+        "generalization_gap": null
+      },
+      "456": {
+        "seed": 456,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/multiroom_hdorl_s456/final_model.zip",
+        "train": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 120.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 200.0,
+          "episodes": 20
+        },
+        "generalization_gap": null
+      },
+      "789": {
+        "seed": 789,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/multiroom_hdorl_s789/final_model.zip",
+        "train": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 120.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 200.0,
+          "episodes": 20
+        },
+        "generalization_gap": null
+      },
+      "1000": {
+        "seed": 1000,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/multiroom_hdorl_s1000/final_model.zip",
+        "train": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 120.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 200.0,
+          "episodes": 20
+        },
+        "generalization_gap": null
+      },
+      "2024": {
+        "seed": 2024,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/multiroom_hdorl_s2024/final_model.zip",
+        "train": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 120.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 200.0,
+          "episodes": 20
+        },
+        "generalization_gap": null
+      },
+      "2025": {
+        "seed": 2025,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/multiroom_hdorl_s2025/final_model.zip",
+        "train": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 120.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 200.0,
+          "episodes": 20
+        },
+        "generalization_gap": null
+      },
+      "2026": {
+        "seed": 2026,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/multiroom_hdorl_s2026/final_model.zip",
+        "train": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 120.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 200.0,
+          "episodes": 20
+        },
+        "generalization_gap": null
+      },
+      "3141": {
+        "seed": 3141,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/multiroom_hdorl_s3141/final_model.zip",
+        "train": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 120.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 200.0,
+          "episodes": 20
+        },
+        "generalization_gap": null
+      },
+      "9999": {
+        "seed": 9999,
+        "model_path": "/home/pandzephyr/Documents/Thesis/code/experiments/multiroom_hdorl_s9999/final_model.zip",
+        "train": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 120.0,
+          "episodes": 20
+        },
+        "test": {
+          "mean_reward": 0.0,
+          "std_reward": 0.0,
+          "min_reward": 0.0,
+          "max_reward": 0.0,
+          "mean_length": 200.0,
+          "episodes": 20
+        },
+        "generalization_gap": null
+      }
+    },
+    "aggregate": {
+      "mean_train_reward": 0.0,
+      "std_train_reward": 0.0,
+      "mean_test_reward": 0.0,
+      "std_test_reward": 0.0,
+      "mean_gen_gap": null,
+      "std_gen_gap": 0.0
+    }
+  }
+]

@@ -1,0 +1,77 @@
+# Phase 2 Hyperparameters for HDORL — MiniGrid Experiments
+#
+# Changes from Phase 1 (GVGAI):
+# - MiniGrid environments instead of GVGAI
+# - One-hot encoding (20ch) instead of tile-vector (16ch)
+# - 10M timesteps (vs 1M) for statistical power
+# - 10 seeds (vs 5) for significance
+# - CNN kernels adapted for smaller grid observations
+
+# Environment
+env:
+  games:
+    obstacles:
+      env_id: "MiniGrid-Dynamic-Obstacles-6x6-v0"
+      reward_type: "dense"       # DenseRewardWrapper: +0.01/step, -1.0 collision
+      grid_size: 6               # 6×6 including walls
+      max_steps: 144             # 4 * 6^2
+    doorkey:
+      env_id: "MiniGrid-DoorKey-16x16-v0"
+      reward_type: "periodic"    # PeriodicRewardWrapper: +0.5 key pickup
+      grid_size: 16
+      max_steps: 2560            # 10 * 16^2
+    multiroom:
+      env_id: "MiniGrid-MultiRoom-N6-v0"
+      reward_type: "sparse"      # No wrapper — default terminal reward
+      grid_size: 25              # 25×25
+      max_steps: 120             # 6 * 20
+  local_view_size: 7             # MiniGrid default agent_view_size
+  encoding: "one_hot"            # 20-channel one-hot (object:11 + color:6 + state:3)
+
+# Architecture (adapted for MiniGrid's small grids)
+model:
+  type: "hdorl"                  # "hdorl" or "dorl"
+  subgoal_dim: 64                # Manager output dimension (same as Phase 1)
+  features_dim: 64               # FC output (same as Phase 1)
+  adaptive_pool_size: 4          # Reduced from Phase 1's 7 (proportionate for smaller inputs)
+  net_arch: []                   # No extra MLP between extractor and action/value heads
+  manager:
+    conv_channels: [32, 64]      # Same channel counts as Phase 1
+    kernel_size: 3               # Reduced from Phase 1's k=4 (for 6-25 cell grids)
+    padding: 1                   # Preserve spatial dimensions in small grids
+    fc_hidden: 256
+  worker:
+    conv_channels: [32]          # Single-layer CNN (same as Phase 1)
+    kernel_size: 3               # Same as Phase 1
+    fc_hidden: 256
+
+# PPO Hyperparameters (identical to Phase 1 — fair comparison)
+ppo:
+  learning_rate: 3e-4
+  n_steps: 2048
+  batch_size: 64
+  n_epochs: 10
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_range: 0.2
+  ent_coef: 0.0                  # Same as Phase 1 default
+  vf_coef: 0.5
+  max_grad_norm: 0.5
+
+# Training
+training:
+  total_timesteps: 10_000_000    # 10× Phase 1 for statistical power
+  n_envs: 8                      # SubprocVecEnv parallelism (same as Phase 1)
+  seeds: [42, 123, 456, 789, 1000, 2024, 2025, 2026, 3141, 9999]
+  log_interval: 10
+  save_freq: 500_000             # Checkpoint every 500K steps (20 checkpoints total)
+
+# Evaluation
+evaluation:
+  n_eval_episodes: 100
+  eval_freq: 250_000
+
+# Logging
+logging:
+  tensorboard: true
+  log_dir: "experiments"

@@ -1,0 +1,29 @@
+# HDORL Project Dependencies
+
+# Core RL
+stable-baselines3>=2.0.0
+gymnasium>=0.29.0
+torch>=2.0.0
+
+# GVGAI (install separately if needed)
+# pip install gvgai-gym
+# OR: git clone https://github.com/rubenrtorrado/GVGAI_GYM
+
+# MiniGrid (Phase 2)
+minigrid>=3.0.0
+pygame-ce>=2.5.0
+
+# Utilities
+numpy>=1.24.0
+matplotlib>=3.7.0
+tensorboard>=2.14.0
+pyyaml>=6.0
+Pillow>=10.0.0
+
+# Analysis (statistics, dimensionality reduction, figure generation)
+scipy>=1.11.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+
+# Development
+pytest>=7.0.0
